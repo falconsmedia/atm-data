@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:12:37.353498Z",
+  "updated_at": "2026-12-01T20:41:56.266778Z",
   "total": 59655,
   "banks": {
     "Ziraat Bankası": 8475,
@@ -104479,9 +104479,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Güngören Sanayi Şubesi/İstanbul",
-      "adres": "Sanayi Mah. Sancaklı Cad. No:42",
-      "lat": 41.026618,
-      "lng": 28.880092
+      "adres": "Sanayi Mah. Atatürk Cad. No:51/3/46 34165 ",
+      "lat": 41.021561,
+      "lng": 28.880247
     },
     {
       "bank_no": 5,
@@ -106423,9 +106423,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Organize Sanayi Şubesi/Kayseri",
-      "adres": "Kayseri Osb Mah. 10. Cad. No:4/D",
-      "lat": 38.73585,
-      "lng": 35.365369
+      "adres": "Kayseri Osb Mah. 11. Cad. No:9C 38170 ",
+      "lat": 38.735303,
+      "lng": 35.367188
     },
     {
       "bank_no": 5,
@@ -106494,7 +106494,7 @@
     {
       "bank_no": 5,
       "bank_name": "Halkbank",
-      "adi": "Yeşilhisar Kayseri Uydu Şubesi",
+      "adi": "Yeşilhisar Kayseri Şubesi",
       "adres": "Camikebir Mahallesi Hisar Sokak No:16A 38800 ",
       "lat": 38.353517,
       "lng": 35.090361
