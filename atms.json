@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T20:41:56.266778Z",
-  "total": 59655,
+  "updated_at": "2026-12-03T01:52:16.122595Z",
+  "total": 59656,
   "banks": {
     "Ziraat Bankası": 8475,
-    "Halkbank": 5133,
+    "Halkbank": 5134,
     "Vakıfbank": 5076,
     "Akbank": 6817,
     "Alternatifbank": 46,
@@ -100490,6 +100490,14 @@
       "adres": "Prof. Dr. Ahmet Taner Kışlalı Mah. 2715 Sok. No:2/15 06810 ",
       "lat": 39.874224,
       "lng": 32.689284
+    },
+    {
+      "bank_no": 5,
+      "bank_name": "Halkbank",
+      "adi": "Ankara Ticaret Odası Uydu Şubesi",
+      "adres": "Söğütözü Mah. 2176. Cad. No: 1/1 06530 ",
+      "lat": 39.910609,
+      "lng": 32.801485
     },
     {
       "bank_no": 5,
