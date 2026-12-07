@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T11:37:07.895266Z",
-  "total": 59708,
+  "updated_at": "2026-12-07T12:55:48.860253Z",
+  "total": 59704,
   "banks": {
     "Ziraat Bankası": 8475,
     "Halkbank": 5134,
@@ -10,7 +10,7 @@
     "Burgan Bank": 50,
     "Birleşik Fon Bankası": 1,
     "QNB": 4183,
-    "Şekerbank": 499,
+    "Şekerbank": 495,
     "Turkland Bank": 11,
     "ICBC Turkey": 35,
     "ING Bank": 1568,
@@ -239198,14 +239198,6 @@
     {
       "bank_no": 22,
       "bank_name": "Şekerbank",
-      "adi": "İstoç/İstanbul",
-      "adres": "İstoç Ticaret Merkezi, 2. Ada (3.Yol Sokak), No:1-3  Bağcıla",
-      "lat": 41.065399,
-      "lng": 28.825561
-    },
-    {
-      "bank_no": 22,
-      "bank_name": "Şekerbank",
       "adi": "İvedik Organize Sanayi",
       "adres": "Ostim Mahallesi 1475. Sokak 1/A İvedik Organize Sanayi Bölge",
       "lat": 39.999434,
@@ -239778,14 +239770,6 @@
       "adres": "Meclis Mahallesi, Atatürk Caddesi, No: 107A Sancaktepe / İst",
       "lat": 41.009564,
       "lng": 29.208833
-    },
-    {
-      "bank_no": 22,
-      "bank_name": "Şekerbank",
-      "adi": "Sefaköy",
-      "adres": "Fevzi Çakmak Mahallesi, Ahmet Kocabıyık Sokak, No:20/A Küçük",
-      "lat": 41.004427364866,
-      "lng": 28.7943564754221
     },
     {
       "bank_no": 22,
@@ -241590,14 +241574,6 @@
     {
       "bank_no": 22,
       "bank_name": "Şekerbank",
-      "adi": "Sefaköy Şube",
-      "adres": "Fevzi Çakmak Mah. Ahmet Kocabıyık Sok. No:20/A Sefaköy",
-      "lat": 41.0124288,
-      "lng": 28.9734656
-    },
-    {
-      "bank_no": 22,
-      "bank_name": "Şekerbank",
       "adi": "Kavacık Şube",
       "adres": "Kavacık Mah. Fatih Sultan Mehmet Cad. Universal Plaza No:36 ",
       "lat": 41.0937000000001,
@@ -242114,14 +242090,6 @@
       "adres": "Aydınlıkevler Mah. Gazi Mustafa Kemal Blv. No:394",
       "lat": 36.780708,
       "lng": 34.586582
-    },
-    {
-      "bank_no": 22,
-      "bank_name": "Şekerbank",
-      "adi": "İstoç Şube",
-      "adres": "Mahmutbey Mah. İstoç Tic. Merkz 2.Ada(3.Yol Sok) No: 1-3 ",
-      "lat": 41.0653540000001,
-      "lng": 28.8301760000001
     },
     {
       "bank_no": 22,
