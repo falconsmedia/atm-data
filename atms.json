@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T17:13:56.994140Z",
-  "total": 59663,
+  "updated_at": "2026-12-14T18:49:35.814852Z",
+  "total": 59664,
   "banks": {
     "Ziraat Bankası": 8474,
-    "Halkbank": 5135,
+    "Halkbank": 5136,
     "Vakıfbank": 5076,
     "Akbank": 6811,
     "Alternatifbank": 46,
@@ -102847,17 +102847,17 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Pamukkale Denizli Şubesi",
-      "adres": "Yunusemre Mah. Bursa Cad. No:127/A ",
-      "lat": 37.742849,
-      "lng": 29.105578
+      "adres": "Yunusemre Mah. Süleyman Demirel Bul. No:34 20160 ",
+      "lat": 37.746711,
+      "lng": 29.107793
     },
     {
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Saltak Şubesi/Denizli",
-      "adres": "Sırakapılar Mah. Saltak Cad. No:64A 20010 ",
-      "lat": 37.779315,
-      "lng": 29.082135
+      "adres": "Sırakapılar Mah. Saltak Cad. No:105A 20010 ",
+      "lat": 37.776485,
+      "lng": 29.082268
     },
     {
       "bank_no": 5,
@@ -107863,9 +107863,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Arifiye Şubesi/Sakarya",
-      "adres": "Arifbey Mahallesi Hercai Sokak No:2 ",
-      "lat": 40.713764,
-      "lng": 30354226.0
+      "adres": "Arifbey Mah. Şehit Mustafa Sezer Cad. No:3E 54580 ",
+      "lat": 40.715199,
+      "lng": 30.361897
     },
     {
       "bank_no": 5,
@@ -107895,9 +107895,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Hendek Şubesi/ Sakarya",
-      "adres": "Kemaliye Mah. Şehit Ali Gaffar Okkan Cad. No:33 A",
-      "lat": 40.79609,
-      "lng": 30.743452
+      "adres": "Kemaliye Mah. Prof. Dr. Ayhan Kızıl Cad.  No:8 54300 ",
+      "lat": 40.795668,
+      "lng": 30.741749
     },
     {
       "bank_no": 5,
@@ -108722,6 +108722,14 @@
       "adres": "Durak Mah. Gazi Bulvarı No: 95/Z12 ",
       "lat": 38.671118,
       "lng": 29.418862
+    },
+    {
+      "bank_no": 5,
+      "bank_name": "Halkbank",
+      "adi": "Sivaslı Uşak Uydu Şubesi",
+      "adres": "Konak Mahallesi Gazi Bulvarı No:111/A 64800 ",
+      "lat": 38.497249,
+      "lng": 29.679641
     },
     {
       "bank_no": 5,
@@ -382119,9 +382127,9 @@
       "bank_no": 32,
       "bank_name": "İş Bankası",
       "adi": "Maslak/İstanbul",
-      "adres": "Maslak Mahallesi Eski Büyükdere Caddesi No:33/A",
-      "lat": 41.108758,
-      "lng": 29.020246
+      "adres": "Maslak Mahallesi Büyükdere Caddesi Maslak İş Hanı No:239/2 ",
+      "lat": 41.110761,
+      "lng": 29.024816
     },
     {
       "bank_no": 32,
