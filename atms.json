@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T14:06:08.996346Z",
-  "total": 59664,
+  "updated_at": "2026-12-17T09:28:05.277726Z",
+  "total": 59661,
   "banks": {
     "Ziraat Bankası": 8474,
     "Halkbank": 5136,
@@ -9,11 +9,11 @@
     "Alternatifbank": 46,
     "Burgan Bank": 50,
     "Birleşik Fon Bankası": 1,
-    "QNB": 4183,
+    "QNB": 4181,
     "Şekerbank": 495,
     "Turkland Bank": 11,
     "ICBC Turkey": 35,
-    "ING Bank": 1568,
+    "ING Bank": 1567,
     "TEB": 1856,
     "Türk Ticaret Bankası": 16,
     "Garanti BBVA": 7359,
@@ -235894,10 +235894,10 @@
     {
       "bank_no": 15,
       "bank_name": "QNB",
-      "adi": "Çorlu Çarşı",
-      "adres": "Cemaliye Mah. Eski Hükümet Cad. No:2-6/A",
-      "lat": 41.161696,
-      "lng": 27.800578
+      "adi": "Çorlu Sanayi",
+      "adres": " Şeyhsinan Mah. Ali Osman Çelebi Bul. A1 Blok No:79/1A ",
+      "lat": 41.151753,
+      "lng": 27.778373
     },
     {
       "bank_no": 15,
@@ -236654,14 +236654,6 @@
     {
       "bank_no": 15,
       "bank_name": "QNB",
-      "adi": "Kadirli",
-      "adres": "Savrun Mah. Atatürk Cad. No:46/A ",
-      "lat": 37.370017,
-      "lng": 36.097808
-    },
-    {
-      "bank_no": 15,
-      "bank_name": "QNB",
       "adi": "Kağıthane",
       "adres": "Merkez Mah. Bağlar Cad. No:4A ",
       "lat": 41.082315,
@@ -237414,14 +237406,6 @@
     {
       "bank_no": 15,
       "bank_name": "QNB",
-      "adi": "Necatibey",
-      "adres": "Necatibey Caddesi .No:9 Sıhhiye",
-      "lat": 39.925262,
-      "lng": 32.852715
-    },
-    {
-      "bank_no": 15,
-      "bank_name": "QNB",
       "adi": "Nevşehir",
       "adres": "Yeni Mahalle Kayseri Caddesi No:19 ",
       "lat": 38.626045,
@@ -237718,10 +237702,10 @@
     {
       "bank_no": 15,
       "bank_name": "QNB",
-      "adi": "Kahramanmaraş İstasyon",
-      "adres": "İstasyon Mah. 78001 Sk. No:29L ",
-      "lat": 37.565297,
-      "lng": 36.930692
+      "adi": "Kahramanmaraş Onikişubat ",
+      "adres": "Mimar Sinan Mah. Alparslan Türkeş Bul. No:62E ",
+      "lat": 36.883361,
+      "lng": 37.5889
     },
     {
       "bank_no": 15,
@@ -254770,14 +254754,6 @@
       "adres": "Gaziosmapaşa Mahallesi İran Caddesi No:29/1,29/2 Çankaya/Ank",
       "lat": 39.898642,
       "lng": 32.863339
-    },
-    {
-      "bank_no": 26,
-      "bank_name": "ING Bank",
-      "adi": "Ankara Optimum",
-      "adres": "Optimum Outlet Center No: 93 Zemin Kat 11/D Eryaman Ayaş Yol",
-      "lat": 39.965456,
-      "lng": 32.632075
     },
     {
       "bank_no": 26,
