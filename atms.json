@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T09:19:23.169209Z",
-  "total": 59660,
+  "updated_at": "2026-12-19T08:59:33.440734Z",
+  "total": 59656,
   "banks": {
     "Ziraat Bankası": 8474,
     "Halkbank": 5136,
@@ -17,7 +17,7 @@
     "TEB": 1856,
     "Türk Ticaret Bankası": 16,
     "Garanti BBVA": 7359,
-    "İş Bankası": 7472,
+    "İş Bankası": 7468,
     "Yapı Kredi": 6975,
     "Arap Türk Bankası": 4,
     "HSBC": 74,
@@ -384542,14 +384542,6 @@
     {
       "bank_no": 32,
       "bank_name": "İş Bankası",
-      "adi": "Nato/İzmir",
-      "adres": "İnkılap Mahallesi 448/1 Sokak 6 Nolu Blok No:2/1-C",
-      "lat": 38.392066,
-      "lng": 27.144336
-    },
-    {
-      "bank_no": 32,
-      "bank_name": "İş Bankası",
       "adi": "Aliağa/İzmir",
       "adres": "Kazımdirik Mahallesi İstiklal Caddesi No:76/A",
       "lat": 38.800244,
@@ -386130,14 +386122,6 @@
       "adres": "Şekerpınar Mahallesi Muhsin Yazıcıoğlu Caddesi No:83",
       "lat": 40.164074,
       "lng": 34.376064
-    },
-    {
-      "bank_no": 32,
-      "bank_name": "İş Bankası",
-      "adi": "Osmancık/Çorum",
-      "adres": "Yazı Mahallesi Ahmet Çörekçi Caddesi No:18/A",
-      "lat": 40.973075,
-      "lng": 34.799323
     },
     {
       "bank_no": 32,
@@ -387774,14 +387758,6 @@
     {
       "bank_no": 32,
       "bank_name": "İş Bankası",
-      "adi": "Ellialtılar/Samsun",
-      "adres": "Bahçelievler Mahallesi İstiklal Caddesi No:172/A",
-      "lat": 41.279508,
-      "lng": 36.342994
-    },
-    {
-      "bank_no": 32,
-      "bank_name": "İş Bankası",
       "adi": "Bafra/Samsun",
       "adres": "Hacı Nabi Mahallesi Tekel Caddesi No:21",
       "lat": 41.566294,
@@ -388618,14 +388594,6 @@
       "adres": "Karaaptiler Mahallesi Abdibey Caddesi No:150/Z1 ",
       "lat": 40.710575,
       "lng": 30.395053
-    },
-    {
-      "bank_no": 32,
-      "bank_name": "İş Bankası",
-      "adi": "Diyalog Merkezi-2",
-      "adres": "Tuna Mahallesi 1710 Sokak No:2/301 ",
-      "lat": 38.455556,
-      "lng": 27.119722
     },
     {
       "bank_no": 32,
