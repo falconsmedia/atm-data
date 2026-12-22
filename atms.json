@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T10:17:23.139657Z",
-  "total": 59656,
+  "updated_at": "2026-12-22T09:57:56.943059Z",
+  "total": 59652,
   "banks": {
     "Ziraat Bankası": 8474,
     "Halkbank": 5136,
-    "Vakıfbank": 5076,
+    "Vakıfbank": 5075,
     "Akbank": 6811,
     "Alternatifbank": 46,
     "Burgan Bank": 49,
@@ -13,7 +13,7 @@
     "Şekerbank": 495,
     "Turkland Bank": 11,
     "ICBC Turkey": 35,
-    "ING Bank": 1567,
+    "ING Bank": 1565,
     "TEB": 1856,
     "Türk Ticaret Bankası": 16,
     "Garanti BBVA": 7359,
@@ -21,7 +21,7 @@
     "Yapı Kredi": 6975,
     "Arap Türk Bankası": 4,
     "HSBC": 74,
-    "Turkish Bank": 6,
+    "Turkish Bank": 5,
     "Citibank": 2,
     "Société Générale": 1,
     "JPMorgan Chase": 1,
@@ -101135,9 +101135,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Necatibey Şubesi/Ankara",
-      "adres": "Korkutreis Mah. Necatibey Cad. No:36/B",
-      "lat": 39.924933,
-      "lng": 32.851783
+      "adres": "Kızılay Mahallesi Necatibey Caddesi No:5 06420 ",
+      "lat": 39.925388,
+      "lng": 32.853336
     },
     {
       "bank_no": 5,
@@ -103535,9 +103535,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Şebinkarahisar Şubesi/Giresun",
-      "adres": "Fatih Mah. Konuk Cad. No:19",
-      "lat": 40.28819,
-      "lng": 38.424109
+      "adres": "Bülbül Mahallesi Giresun Caddesi No:35A 28400 ",
+      "lat": 40.292119,
+      "lng": 38.424011
     },
     {
       "bank_no": 5,
@@ -103951,17 +103951,17 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Avcılar Şubesi/İstanbul",
-      "adres": "Üniversite Mah. Sıhhiye Sok. No:1/1  34320 ",
-      "lat": 40.989896,
-      "lng": 28.715689
+      "adres": "Merkez Mahallesi Reşitpaşa Caddesi No:8 İç Kapı No:1 34310",
+      "lat": 40.979451,
+      "lng": 28.729186
     },
     {
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Avcılar Ticari Şubesi/İstanbul",
-      "adres": "Üniversite Mah. Sıhhiye Sok. No:1/1 Kat:2 34320 ",
-      "lat": 40.989896,
-      "lng": 28.715689
+      "adres": "Merkez Mahallesi Reşitpaşa Caddesi No:8 İç Kapı No:3 34310 ",
+      "lat": 40.979427,
+      "lng": 28.729239
     },
     {
       "bank_no": 5,
@@ -104655,9 +104655,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "İstoç Şubesi/İstanbul",
-      "adres": "Mahmutbey Mah.2432.Sok. No:132-138",
-      "lat": 41.066862,
-      "lng": 28.822593
+      "adres": "Mahmutbey Mah. 2432. Sok. No:101 34218 ",
+      "lat": 41.066631,
+      "lng": 28.823371
     },
     {
       "bank_no": 5,
@@ -107559,9 +107559,9 @@
       "bank_no": 5,
       "bank_name": "Halkbank",
       "adi": "Turgutreis Şubesi/Muğla",
-      "adres": "Bahçelievler Mah. Mehmet Hilmi Cad. No:75/A-B",
-      "lat": 37.008952,
-      "lng": 27.264103
+      "adres": "Bahçelievler Mah. Gümüşlük Cad. Turgutreis Otogarı ",
+      "lat": 37.009696,
+      "lng": 27.265947
     },
     {
       "bank_no": 5,
@@ -142038,14 +142038,6 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Afyonkarahisar Sağlık Bilimleri Üniversitesi Bağlı Şubesi",
-      "adres": "Dörtyol Mahallesi 2078. Sokak No:10 E/Z",
-      "lat": 38.786047,
-      "lng": 30.466545
-    },
-    {
-      "bank_no": 6,
-      "bank_name": "Vakıfbank",
       "adi": "Afyonkarahisar Şubesi",
       "adres": "Dumlupınar Mahallesi Karagözoğlu Sokak No:12A-12B",
       "lat": 38.756743,
@@ -147327,9 +147319,9 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "İzmir Kemeraltı Şubesi",
-      "adres": "Anafartalar Caddesi No:96",
-      "lat": 38.418,
-      "lng": 27.1322
+      "adres": "Konak Mahallesi Adnan 865 Sokak No:4-12",
+      "lat": 38.4186,
+      "lng": 27.1327
     },
     {
       "bank_no": 6,
@@ -254935,17 +254927,9 @@
       "bank_no": 26,
       "bank_name": "ING Bank",
       "adi": "Gaziantep",
-      "adres": "İncilipınar Mh. Muammer Aksoy Blv. Osmanlı İş Merkezi No: 30",
+      "adres": "Değirmiçem Mah. Prf. Muammer Aksoy Bul. Osmanlı İş Merkezi N",
       "lat": 37.06899,
       "lng": 37.3711
-    },
-    {
-      "bank_no": 26,
-      "bank_name": "ING Bank",
-      "adi": "İskenderun",
-      "adres": "Park Forbes Avm Süleymaniye Mah. Atatürk Bulvarı No:93A 2.Ka",
-      "lat": 36.593208,
-      "lng": 36.16018
     },
     {
       "bank_no": 26,
@@ -254986,14 +254970,6 @@
       "adres": "Karabaş Mah. Cumhuriyet Cad. No:158/4 İzmit/Kocaeli",
       "lat": 40.763938,
       "lng": 29.931603
-    },
-    {
-      "bank_no": 26,
-      "bank_name": "ING Bank",
-      "adi": "Kahramanmaraş",
-      "adres": "Cumhuriyet Mah. Prof. Dr. Necmettin Erbakan Bulvarı No:140/E",
-      "lat": 37.596625,
-      "lng": 36.849278
     },
     {
       "bank_no": 26,
@@ -445154,14 +445130,6 @@
       "adres": "Moda Cad. Rıza Paşa Sok. Moda Apt. No: 1",
       "lat": 40.984382,
       "lng": 29.024378
-    },
-    {
-      "bank_no": 45,
-      "bank_name": "Turkish Bank",
-      "adi": "İzmir Şube",
-      "adres": "Akdeniz, Gazi Blv. No: 68/A",
-      "lat": 38.424023,
-      "lng": 27.136712
     },
     {
       "bank_no": 45,
