@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T09:57:56.943059Z",
-  "total": 59652,
+  "updated_at": "2026-12-23T09:43:27.944287Z",
+  "total": 59640,
   "banks": {
-    "Ziraat Bankası": 8474,
+    "Ziraat Bankası": 8475,
     "Halkbank": 5136,
     "Vakıfbank": 5075,
     "Akbank": 6811,
@@ -18,7 +18,7 @@
     "Türk Ticaret Bankası": 16,
     "Garanti BBVA": 7359,
     "İş Bankası": 7468,
-    "Yapı Kredi": 6975,
+    "Yapı Kredi": 6962,
     "Arap Türk Bankası": 4,
     "HSBC": 74,
     "Turkish Bank": 5,
@@ -53991,33 +53991,41 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Aladağ/Adana Şubesi",
-      "adres": "Mansurlu Mah. İnönü Cd. No: 19 A 01720 Aladağ Adana ",
-      "lat": 37.54586,
-      "lng": 35.39495
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ceyhan/Adana Şubesi",
-      "adres": "Atatürk Mah. Atatürk Cd. No: 234 01960 Ceyhan Adana ",
-      "lat": 37.027646,
-      "lng": 35.812032
+      "adres": "Mansurlu Mah. İnönü Cd. No: 1 01720  Aladağ Adana ",
+      "lat": 37.54626,
+      "lng": 35.39443
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Çamlıyol-Ceyhan/Adana Şubesi",
-      "adres": "İstiklal Mah. İbrahim Mete Blv. No: 103 01920 Ceyhan Adana ",
-      "lat": 37.02663,
-      "lng": 35.829
+      "adres": "İstiklal Mah. İbrahim Mete Blv. No: 103 / 1 01920  Ceyhan Ad",
+      "lat": 37.02674,
+      "lng": 35.82912
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ceyhan/Adana Şubesi",
+      "adres": "Atatürk Mah. Atatürk Cd. No: 234 01920  Ceyhan Adana ",
+      "lat": 37.02764,
+      "lng": 35.81203
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Mahfesığmaz/Adana Şubesi",
-      "adres": "Toros Mah. Şehitler Blv. No: 41 B 01170 Çukurova Adana ",
-      "lat": 37.03529,
-      "lng": 35.30702
+      "adres": "Toros Mah. Şehitler Blv. No: 41 B 01170  Çukurova Adana ",
+      "lat": 37.03498,
+      "lng": 35.30724
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Toros/Adana Şubesi",
+      "adres": "Güzelyalı Mah. Turgut Özal Blv. No: 4 01170  Çukurova Adana ",
+      "lat": 37.04126,
+      "lng": 35.31438
     },
     {
       "bank_no": 3,
@@ -54026,14 +54034,6 @@
       "adres": "Belediye Evleri Mah. Dr.Sadık Ahmet Blv. No: 42 D 01360  Çuk",
       "lat": 37.04341,
       "lng": 35.25666
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Toros/Adana Şubesi",
-      "adres": "Güzelyalı Mah. Turgut Özal Blv. No: 44 B 01170 Çukurova Adan",
-      "lat": 37.04124,
-      "lng": 35.31429
     },
     {
       "bank_no": 3,
@@ -54047,65 +54047,73 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Feke/Adana Şubesi",
-      "adres": "İslam Mah. Kocayurdan Küme Evleri No: 38 D 01660 Feke Adana ",
-      "lat": 37.81457,
-      "lng": 35.91193
+      "adres": "İslam Mah. Kocayurdan Küme Evleri No: 38 D 01660  Feke Adana",
+      "lat": 37.81649,
+      "lng": 35.92009
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "İmamoğlu/Adana Şubesi",
-      "adres": "Hürriyet Mah. F.Sultan Mehmet Blv. No: 48 A 01700 İmamoğlu A",
-      "lat": 37.25501,
-      "lng": 35.66037
+      "adres": "Hürriyet Mah. F.Sultan Mehmet Blv. No: 48 A 01700  İmamoğlu ",
+      "lat": 37.25492,
+      "lng": 35.66017
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Karaisalı/Adana Şubesi",
-      "adres": "Karapınar Mah. Ali Durak Cd. No: 2 01770 Karaisalı Adana ",
-      "lat": 37.25708,
-      "lng": 35.05908
+      "adres": "Karapınar Mah. Ali Durak Cd. No: 2 / 2 01770  Karaisalı Adan",
+      "lat": 37.25701,
+      "lng": 35.05872
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Karataş/Adana Şubesi",
-      "adres": "Yeni Mah. 1 Sk. No: 12 A 01900 Karataş Adana ",
+      "adres": "Yeni Mah. 1 Sk. No: 12 A 01900  Karataş Adana ",
       "lat": 36.56524,
-      "lng": 35.38437
+      "lng": 35.3842
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Anavarza-Kozan/Adana Şubesi",
-      "adres": "Türkeli Mah. Turgut Özal Blv. No: 174 A 01510 Kozan Adana ",
-      "lat": 37.46323,
-      "lng": 35.82444
+      "adres": "Türkeli Mah. Turgut Özal Blv. No: 174 A 01510  Kozan Adana ",
+      "lat": 37.46316,
+      "lng": 35.82446
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Kozan/Adana Şubesi",
-      "adres": "Tufanpaşa Mah. Irmak Cd. No: 24 A 01510 Kozan Adana ",
-      "lat": 37.44842,
-      "lng": 35.81606
+      "adres": "Tufanpaşa Mah. Irmak Cd. No: 24 A 01510  Kozan Adana ",
+      "lat": 37.4485,
+      "lng": 35.81619
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Pozantı/Adana Şubesi",
-      "adres": "İstiklal Mah. Atatürk. Cd. No: 37 01470 Pozanti Adana ",
-      "lat": 37.42258,
-      "lng": 34.8721
+      "adres": "İstiklal Mah. Atatürk. Cd. No: 37 A 01470  Pozantı Adana ",
+      "lat": 37.42268,
+      "lng": 34.87211
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Saimbeyli/Adana Şubesi",
-      "adres": "İslam Mah. Şehit Ufuk Çınar Cd. No: 2 01740 Saimbeyli Adana ",
-      "lat": 37.98468,
-      "lng": 36.08905
+      "adres": "İslam Mah. Şehit Ufuk Çınar Cd. No: 1 01740  Saimbeyli Adana",
+      "lat": 37.98445,
+      "lng": 36.08902
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Sarıçam/Adana Şubesi",
+      "adres": "Yıldırım Beyazıt Mah. 521 Sk. No: 1 A 01250  Sarıçam Adana ",
+      "lat": 37.02493,
+      "lng": 35.39833
     },
     {
       "bank_no": 3,
@@ -54118,14 +54126,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Sarıçam/Adana Şubesi",
-      "adres": "Yıldırım Beyazıt Mah. 521 Sk. No: 1 A 01250  Sarıçam Adana ",
-      "lat": 37.02486,
-      "lng": 35.39832
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Adana Osb Ticari Şube",
       "adres": "Acıdereosb Turgut Özal Blv. No: 9 01350  Sarıçam Adana ",
       "lat": 36.97282,
@@ -54134,58 +54134,58 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Adana Şubesi",
-      "adres": "Tepebağ Mah. Abidinpaşa Cd. No: 11 01010 Seyhan Adana ",
-      "lat": 36.98655,
-      "lng": 35.32632
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Türkmenbaşı Bulvarı/Adana Şubesi",
-      "adres": "Pınar Mah. Ali Bozdoğanoğlu Blv. No: 48 /1C 01160 Seyhan Ada",
-      "lat": 37.023555,
-      "lng": 35.279771
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Yağcami/Adana Şubesi",
-      "adres": "Sucuzade Mah. Obalar Cd. No: 23 A 01010 Seyhan Adana ",
-      "lat": 36.983543,
-      "lng": 35.322889
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Barkal/Adana Şubesi",
-      "adres": "Fevzipaşa Mah. Turhan Cemal Beriker Blv. No: 290 /13A 01323 ",
-      "lat": 36.99238,
-      "lng": 35.3252
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Adana Kurumsal Şube",
-      "adres": "Çınarlı Mah. Turhan Cemal Beriker No: 45 A 01060 Seyhan Adan",
-      "lat": 36.991818,
-      "lng": 35.323436
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Eskiistasyon/Adana Şubesi",
-      "adres": "Hurmalı Mah. Kurtuluş Cd. No: 85 A 01060 Seyhan Adana ",
+      "adres": "Hurmalı Mah. Kurtuluş Cd. No: 85 A 01060  Seyhan Adana ",
       "lat": 36.99117,
       "lng": 35.31596
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Kanalköprü/Adana Şubesi",
-      "adres": "Mithatpaşa Mah. Güney Kıyıboyu Cd. No: 153 A 01140  Seyhan A",
-      "lat": 37.00848,
-      "lng": 35.30782
+      "adi": "Baraj Yolu/Adana Şubesi",
+      "adres": "Sümer Mah. Şehit Yüzbaşı Bülent Angın Blv. No: 1 / 1 01140  ",
+      "lat": 37.02512,
+      "lng": 35.31436
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Cemalpaşa/Adana Şubesi",
+      "adres": "Sümer Mah. Şehit Yüzbaşı Bülent Angın Blv. No: 1 01140  Seyh",
+      "lat": 37.01777,
+      "lng": 35.31791
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yeşiloba/Adana Şubesi",
+      "adres": "Onur Mah. Turhan Cemal Beriker Blv. No: 437 /2A 01100  Seyha",
+      "lat": 36.99597,
+      "lng": 35.25777
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yağcami/Adana Şubesi",
+      "adres": "Sucuzade Mah. Obalar Cd. No: 23 A 01010  Seyhan Adana ",
+      "lat": 36.98353,
+      "lng": 35.32322
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Türkmenbaşı Bulvarı/Adana Şubesi",
+      "adres": "Pınar Mah. Ali Bozdoğanoğlu Blv. No: 48 /1C 01160  Seyhan Ad",
+      "lat": 37.02355,
+      "lng": 35.27977
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Barkal/Adana Şubesi",
+      "adres": "Fevzipaşa Mah. Turhan Cemal Beriker Blv. No: 238 01190  Seyh",
+      "lat": 36.99238,
+      "lng": 35.3252
     },
     {
       "bank_no": 3,
@@ -54198,42 +54198,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Seyhan/Adana Şubesi",
-      "adres": "Çınarlı Mah. Turhan Cemal Beriker Blv. No: 45 A 01060  Seyha",
-      "lat": 36.99194,
-      "lng": 35.3232
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Çukurova/Adana Şubesi",
-      "adres": "Gürselpaşa Mah. Şehit Polis Şahin Polat Aydın Cd. No: 1 A 01",
-      "lat": 37.01587,
-      "lng": 35.25185
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Yeşiloba/Adana Şubesi",
-      "adres": "Onur Mah. Turhan Cemal Beriker Blv. No: 437 /2A 01100 Seyhan",
-      "lat": 36.9959,
-      "lng": 35.2577
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Baraj Yolu/Adana Şubesi",
-      "adres": "Sümer Mah. Ş.Yüzbaşı Bülent Angın Blv. No: 103 A / 1 01000 S",
-      "lat": 37.025123,
-      "lng": 35.314364
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Cemalpaşa/Adana Şubesi",
-      "adres": "Sümer Mah. Şehit Yüzbaşı Bülent Angın Blv. No: 25 A 01140 Se",
-      "lat": 37.01745,
-      "lng": 35.31773
+      "adi": "Adana Şubesi",
+      "adres": "Tepebağ Mah. Abidinpaşa Cd. No: 11 01010  Seyhan Adana ",
+      "lat": 36.98651,
+      "lng": 35.32641
     },
     {
       "bank_no": 3,
@@ -54246,32 +54214,80 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Çukurova/Adana Şubesi",
+      "adres": "Gürselpaşa Mah. Şehit Polis Şahin Polat Aydın Cd. No: 1 / 1 ",
+      "lat": 37.01572,
+      "lng": 35.25183
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Atatürk Caddesi/Adana Şubesi",
-      "adres": "Reşatbey Mah. Atatürk Cd. No: 40 A 01120 Seyhan Adana ",
-      "lat": 36.9985,
-      "lng": 35.32392
+      "adres": "Reşatbey Mah. Atatürk Cd. No: 40 A 01120  Seyhan Adana ",
+      "lat": 36.99835,
+      "lng": 35.3243
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Kanalköprü/Adana Şubesi",
+      "adres": "Mithatpaşa Mah. Güney Kıyıboyu Cd. No: 153 A 01140  Seyhan A",
+      "lat": 37.01127,
+      "lng": 35.30437
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Seyhan/Adana Şubesi",
+      "adres": "Çınarlı Mah. Turhan Cemal Beriker Blv. No: 45 A 01060  Seyha",
+      "lat": 36.99194,
+      "lng": 35.3232
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Adana Kurumsal Şube",
+      "adres": "Çınarlı Mah. Turhan Cemal Beriker No: 45 A 01060 Seyhan Adan",
+      "lat": 36.991818,
+      "lng": 35.323436
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Tufanbeyli/Adana Şubesi",
-      "adres": "Cumhuriyet Mah. Saimbeyli Cd. No: 58 B 01640 Tufanbeyli Adan",
-      "lat": 38.25753,
-      "lng": 36.21894
+      "adres": "Cumhuriyet Mah. Saimbeyli Cd. No: 58 A 01640  Tufanbeyli Ada",
+      "lat": 38.25599,
+      "lng": 36.21883
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Yumurtalık/Adana Şubesi",
-      "adres": "Ayas Mah. Atatürk Yumurtalık Blv. No: 11 / Z01 01680 Yumurta",
-      "lat": 36.76884,
-      "lng": 35.79114
+      "adres": "Ayas Mah. Atatürk Yumurtalık Blv. No: 1 01680  Yumurtalık Ad",
+      "lat": 36.76872,
+      "lng": 35.79124
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Mustafa Kemal Paşa Bulvarı/Adana Şubesi",
+      "adres": "Dadaloğlu Mah. Mustafa Kemal Paşa_1 Blv. No: 144 01240  Yüre",
+      "lat": 37.00407,
+      "lng": 35.3648
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yüreğir/Adana Şubesi",
+      "adres": "Cumhuriyet Mah. 770 Sk. No: 5 /1 / Z01 01280 Yüreğir Adana ",
+      "lat": 36.98625,
+      "lng": 35.33812
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Mobilyacılar Sitesi/Adana Şubesi",
-      "adres": "Güzelevler Mah. Meşe Cd. No: 8 01316 Yüreğir Adana ",
+      "adres": "Güzelevler Mah. Meşe Cd. No: 8 / Z01 01316  Yüreğir Adana ",
       "lat": 36.98261,
       "lng": 35.39517
     },
@@ -54282,14 +54298,6 @@
       "adres": "Haydaroğlu Mah. Karataş Blv. No: 80 / Z01 01291  Yüreğir Ada",
       "lat": 36.97342,
       "lng": 35.33996
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Mustafa Kemal Paşa Bulvarı/Adana Şubesi",
-      "adres": "Dadaloğlu Mah. Mustafa Kemal Paşa_1 Blv. No: 144 01240 Yüreğ",
-      "lat": 37.00381,
-      "lng": 35.36507
     },
     {
       "bank_no": 3,
@@ -54334,10 +54342,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Atatürk Bulvarı/Adıyaman Şubesi",
-      "adres": "Barbaros Hayrettin Mah. Atatürk Blv. No: 53 / 1 02100 Adıyam",
-      "lat": 37.75901,
-      "lng": 38.25891
+      "adi": "Hocaömer/Adıyaman Şubesi",
+      "adres": "Hocaömer Mah. Atatürk Blv. No: 192 E 02100 Adıyaman ",
+      "lat": 37.7632,
+      "lng": 38.27442
     },
     {
       "bank_no": 3,
@@ -54350,10 +54358,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Hocaömer/Adıyaman Şubesi",
-      "adres": "Hocaömer Mah. Atatürk Blv. No: 192 E 02100 Adıyaman ",
-      "lat": 37.7632,
-      "lng": 38.27442
+      "adi": "Atatürk Bulvarı/Adıyaman Şubesi",
+      "adres": "Barbaros Hayrettin Mah. Atatürk Blv. No: 53 / 1 02100 Adıyam",
+      "lat": 37.75901,
+      "lng": 38.25891
     },
     {
       "bank_no": 3,
@@ -54543,7 +54551,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Şuhut/Afyonkarahisar Şubesi",
-      "adres": "Kurtuluş Mah. Afyon Cd. No: 1 03800 Şuhut Afyonkarahisar ",
+      "adres": "Kurtuluş Mah. Cumhuriyet Cd. No: 41 / 7 03800 Şuhut Afyonkar",
       "lat": 38.53308,
       "lng": 30.54426
     },
@@ -54743,7 +54751,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Merzifon/Amasya Şubesi",
-      "adres": "Harmanlar Mah. Kara Mustafa Paşa Cd. No: 15 / 18 05300  Merz",
+      "adres": "Harmanlar Mah. Kara Mustafa Paşa Cd. No: 15 / 18 05300 Merzi",
       "lat": 40.86937,
       "lng": 35.46471
     },
@@ -54774,74 +54782,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Siteler/Ankara Şubesi",
-      "adres": "Önder Mah. Taşdelen Cd. No: 11 06360  Altındağ Ankara ",
-      "lat": 39.95894,
-      "lng": 32.89558
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ulus/Ankara Şubesi",
-      "adres": "Hacı Bayram Mah. Anafartalar Cd. No: 16 06050 Altındağ Ankar",
-      "lat": 39.94088,
-      "lng": 32.85867
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Merkez/Ankara Şubesi",
-      "adres": "Hacı Bayram Mah. Şehit Teğmen Kalmaz Posta No: 16 B 06050 Al",
-      "lat": 39.93989,
-      "lng": 32.85637
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Hamamönü/Ankara Şubesi",
-      "adres": "Hacettepe Mah. Kestane Cd. No: 13 06230 Altindağ Ankara ",
-      "lat": 39.93473,
-      "lng": 32.87145
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "İskitler/Ankara Şubesi",
-      "adres": "Zübeyde Hanım Mah. Sebze Bahçeleri Cd. No: 30 06060 Altındağ",
-      "lat": 39.9492,
-      "lng": 32.84066
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Kazım Karabekir/Ankara Şubesi",
-      "adres": "Zübeyde Hanım Mah. Kazım Karabekir Cd. No: 97 / 6 06030 Altı",
-      "lat": 39.95054,
-      "lng": 32.85329
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Aydınlıkevler/Ankara Şubesi",
       "adres": "Aydınlıkevler Mah. Çevreli Cd. No: 49 A 06130 Altındağ Ankar",
       "lat": 39.96219,
       "lng": 32.8792
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Hüseyingazi/Ankara Şubesi",
-      "adres": "Beşikkaya Mah. Orhan Kemal Cd. No: 129 A 06360 Altındağ Anka",
-      "lat": 39.96698,
-      "lng": 32.94621
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Karapürçek/Ankara Şubesi",
-      "adres": "Karapürçek Mah. Şehit Savaş Batu Cd. No: 33 A 06165 Altındağ",
-      "lat": 39.97103,
-      "lng": 32.96839
     },
     {
       "bank_no": 3,
@@ -54866,6 +54810,70 @@
       "adres": "Örnek Mah. Turgut Özal 2 Blv. No: 26 B 06080 Altındağ Ankara",
       "lat": 39.95775,
       "lng": 32.88291
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Hüseyingazi/Ankara Şubesi",
+      "adres": "Beşikkaya Mah. Orhan Kemal Cd. No: 129 A 06360 Altındağ Anka",
+      "lat": 39.96698,
+      "lng": 32.94621
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Karapürçek/Ankara Şubesi",
+      "adres": "Karapürçek Mah. Şehit Savaş Batu Cd. No: 33 A 06165 Altındağ",
+      "lat": 39.97103,
+      "lng": 32.96839
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Kazım Karabekir/Ankara Şubesi",
+      "adres": "Zübeyde Hanım Mah. Kazım Karabekir Cd. No: 97 / 6 06030 Altı",
+      "lat": 39.95054,
+      "lng": 32.85329
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Hamamönü/Ankara Şubesi",
+      "adres": "Hacettepe Mah. Kestane Cd. No: 13 06230 Altindağ Ankara ",
+      "lat": 39.93473,
+      "lng": 32.87145
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Merkez/Ankara Şubesi",
+      "adres": "Hacı Bayram Mah. Şehit Teğmen Kalmaz Posta No: 16 B 06050 Al",
+      "lat": 39.93989,
+      "lng": 32.85637
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "İskitler/Ankara Şubesi",
+      "adres": "Zübeyde Hanım Mah. Sebze Bahçeleri Cd. No: 30 06060 Altındağ",
+      "lat": 39.9492,
+      "lng": 32.84066
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Siteler/Ankara Şubesi",
+      "adres": "Önder Mah. Taşdelen Cd. No: 11 06360  Altındağ Ankara ",
+      "lat": 39.95894,
+      "lng": 32.89558
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ulus/Ankara Şubesi",
+      "adres": "Hacı Bayram Mah. Anafartalar Cd. No: 16 06050 Altındağ Ankar",
+      "lat": 39.94088,
+      "lng": 32.85867
     },
     {
       "bank_no": 3,
@@ -54898,6 +54906,230 @@
       "adres": "Yahyalar Mah. Cumhuriyet Cd. No: 47 A 06740  Çamlıdere Ankar",
       "lat": 40.4913,
       "lng": 32.47607
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ayrancı/Ankara Şubesi",
+      "adres": "Ayrancı Mah. Güvenlik Cd. No: 16 A 06690 Çankaya Ankara ",
+      "lat": 39.90374,
+      "lng": 32.85263
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Konutkent/Ankara Şubesi",
+      "adres": "Prof. Dr. Ahmet Taner Kışlalı Mah. Safranbolu Cd. No: 14 A 0",
+      "lat": 39.875358,
+      "lng": 32.674459
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Çayyolu/Ankara Şubesi",
+      "adres": "Prof. Dr. Ahmet Taner Kışlalı Mah. 2715 Sk. No: 2 /1 06810  ",
+      "lat": 39.87453,
+      "lng": 32.68799
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Tarım Ve Orman Bakanlığı/Ankara Şubesi",
+      "adres": "Üniversiteler Mah. Dumlupınar Blv. No: 161 /1Bha 06800 Çanka",
+      "lat": 39.906761,
+      "lng": 32.743947
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "100. Yıl/Ankara Şubesi",
+      "adres": "İşçi Blokları Mah. Ali Metin Tokdemir Cd. No: 43 B 06530 Çan",
+      "lat": 39.89203,
+      "lng": 32.79915
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Birlik Mahallesi/Ankara Şubesi",
+      "adres": "Birlik Mah. 448 Cd. No: 3 06610  Çankaya Ankara ",
+      "lat": 39.88146,
+      "lng": 32.88161
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yaşamkent/Ankara Şubesi",
+      "adres": "Yaşamkent Mah. Mehmet Rifat Börekçi Cd. No: 2 F 06180 Çankay",
+      "lat": 39.85761,
+      "lng": 32.64465
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Mustafa Kemal Mahallesi/Ankara Şubesi",
+      "adres": "Mustafa Kemal Mah. Şehit Öğretmen Şenay Aybüke Yalçın Cd. No",
+      "lat": 39.91017,
+      "lng": 32.76604
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Başkent/Ankara Şubesi",
+      "adres": "Kızılay Mah. Milli Müdafaa Cd. No: 4 B 06420 Çankaya Ankara ",
+      "lat": 39.92048,
+      "lng": 32.85304
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Köroğlu/Ankara Şubesi",
+      "adres": "Büyükesat Mah. Uğur Mumcu Cd. No: 72 A 06680 Çankaya Ankara ",
+      "lat": 39.89423,
+      "lng": 32.87762
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ankara Kamu Kurumsal Şube",
+      "adres": "Eti Mah. Gazi Mustafa Kemal Blv. No: 164 06570 Çankaya Ankar",
+      "lat": 39.9346,
+      "lng": 32.83912
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Cebeci/Ankara Şubesi",
+      "adres": "Fakülteler Mah. Cemal Gürsel Cd. No: 79 06590 Çankaya Ankara",
+      "lat": 39.93108,
+      "lng": 32.87518
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ümitköy/Ankara Şubesi",
+      "adres": "Ümit Mah. Doğan Taşdelen Blv. No: 60 A 06810  Çankaya Ankara",
+      "lat": 39.8948,
+      "lng": 32.70207
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Koru Sitesi/Ankara Şubesi",
+      "adres": "Koru Mah. Ihlamur Cd. No: 2 / 19 06810 Çankaya Ankara ",
+      "lat": 39.893824,
+      "lng": 32.679868
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Bilkent/Ankara Şubesi",
+      "adres": "Üniversiteler Mah. 1597 Cd. No: 12 / 27 06800 Çankaya Ankara",
+      "lat": 39.8834,
+      "lng": 32.755335
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Balgat/Ankara Şubesi",
+      "adres": "Balgat Mah. Ceyhun Atuf Kansu Cd. No: 34 06520 Çankaya Ankar",
+      "lat": 39.903521,
+      "lng": 32.816148
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Dikmen/Ankara Şubesi",
+      "adres": "İlkadım Mah. Dikmen Cd. No: 219 A 06450  Çankaya Ankara ",
+      "lat": 39.88369,
+      "lng": 32.83956
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Saraçoğlu/Ankara Şubesi",
+      "adres": "Devlet Mah. Yahya Galip Cd. No: 1 06420 Çankaya Ankara ",
+      "lat": 39.917596,
+      "lng": 32.848261
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Oran/Ankara Şubesi",
+      "adres": "Oran Mah. Ferit Recai Ertuğrul Cd. No: 2 / 1 06550 Çankaya A",
+      "lat": 39.84732,
+      "lng": 32.828737
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Topraklık/Ankara Şubesi",
+      "adres": "Ön Cebeci Mah. Kıbrıs Cd. No: 22 B 06590 Çankaya Ankara ",
+      "lat": 39.92469,
+      "lng": 32.86851
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Gaziosmanpaşa/Ankara Şubesi",
+      "adres": "Gaziosmanpaşa Mah. Arjantin Cd. No: 11 06680  Çankaya Ankara",
+      "lat": 39.89867,
+      "lng": 32.86527
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Küçükesat/Ankara Şubesi",
+      "adres": "Barbaros Mah. Esat Cd. No: 92 B 06680  Çankaya Ankara ",
+      "lat": 39.90776,
+      "lng": 32.86553
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Balgat/Ankara Kurumsal Şube",
+      "adres": "Kızılırmak Mah. Mevlana Blv. No: 150 B 06530 Çankaya Ankara ",
+      "lat": 39.898597,
+      "lng": 32.812788
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Hoşdere/Ankara Şubesi",
+      "adres": "Aziziye Mah. Hoşdere Cd. No: 113 06690 Çankaya Ankara ",
+      "lat": 39.89127,
+      "lng": 32.84736
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Beytepe/Ankara Şubesi",
+      "adres": "Beytepe Mah. 5387 Cd. No: 1  Çankaya Ankara ",
+      "lat": 39.85529,
+      "lng": 32.71207
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yenişehir/Ankara Şubesi",
+      "adres": "Kızılay Mah. Atatürk Blv. No: 62 06420 Çankaya Ankara ",
+      "lat": 39.92391,
+      "lng": 32.85432
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Mithatpaşa/Ankara Şubesi",
+      "adres": "Kocatepe Mah. Mithatpaşa Cd. No: 64 A 06420 Çankaya Ankara ",
+      "lat": 39.91897,
+      "lng": 32.85944
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Çukurambar/Ankara Kurumsal Şube",
+      "adres": "Kızılırmak Mah. Dumlupınar Blv. No: 3 C / 4 06530  Çankaya A",
+      "lat": 39.91105,
+      "lng": 32.81298
     },
     {
       "bank_no": 3,
@@ -55094,242 +55326,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Ayrancı/Ankara Şubesi",
-      "adres": "Ayrancı Mah. Güvenlik Cd. No: 16 A 06690 Çankaya Ankara ",
-      "lat": 39.90374,
-      "lng": 32.85263
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Konutkent/Ankara Şubesi",
-      "adres": "Prof. Dr. Ahmet Taner Kışlalı Mah. Safranbolu Cd. No: 14 A 0",
-      "lat": 39.875358,
-      "lng": 32.674459
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Çayyolu/Ankara Şubesi",
-      "adres": "Prof. Dr. Ahmet Taner Kışlalı Mah. 2715 Sk. No: 2 /1 06810  ",
-      "lat": 39.87453,
-      "lng": 32.68799
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Tarım Ve Orman Bakanlığı/Ankara Şubesi",
-      "adres": "Üniversiteler Mah. Dumlupınar Blv. No: 161 /1Bha 06800 Çanka",
-      "lat": 39.906761,
-      "lng": 32.743947
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "100. Yıl/Ankara Şubesi",
-      "adres": "İşçi Blokları Mah. Ali Metin Tokdemir Cd. No: 43 B 06530 Çan",
-      "lat": 39.89203,
-      "lng": 32.79915
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Birlik Mahallesi/Ankara Şubesi",
-      "adres": "Birlik Mah. 448 Cd. No: 3 06610  Çankaya Ankara ",
-      "lat": 39.88146,
-      "lng": 32.88161
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Yaşamkent/Ankara Şubesi",
-      "adres": "Yaşamkent Mah. Mehmet Rifat Börekçi Cd. No: 2 F 06180 Çankay",
-      "lat": 39.85761,
-      "lng": 32.64465
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Mustafa Kemal Mahallesi/Ankara Şubesi",
-      "adres": "Mustafa Kemal Mah. Şehit Öğretmen Şenay Aybüke Yalçın Cd. No",
-      "lat": 39.91017,
-      "lng": 32.76604
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Başkent/Ankara Şubesi",
-      "adres": "Kızılay Mah. Milli Müdafaa Cd. No: 4 B 06420 Çankaya Ankara ",
-      "lat": 39.92048,
-      "lng": 32.85304
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Köroğlu/Ankara Şubesi",
-      "adres": "Büyükesat Mah. Uğur Mumcu Cd. No: 72 A 06680 Çankaya Ankara ",
-      "lat": 39.89423,
-      "lng": 32.87762
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ankara Kamu Kurumsal Şube",
-      "adres": "Eti Mah. Gazi Mustafa Kemal Blv. No: 164 06570 Çankaya Ankar",
-      "lat": 39.9346,
-      "lng": 32.83912
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Cebeci/Ankara Şubesi",
-      "adres": "Fakülteler Mah. Cemal Gürsel Cd. No: 79 06590 Çankaya Ankara",
-      "lat": 39.93108,
-      "lng": 32.87518
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ümitköy/Ankara Şubesi",
-      "adres": "Ümit Mah. Doğan Taşdelen Blv. No: 60 A 06810  Çankaya Ankara",
-      "lat": 39.8948,
-      "lng": 32.70207
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Koru Sitesi/Ankara Şubesi",
-      "adres": "Koru Mah. Ihlamur Cd. No: 2 / 19 06810 Çankaya Ankara ",
-      "lat": 39.893824,
-      "lng": 32.679868
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Bilkent/Ankara Şubesi",
-      "adres": "Üniversiteler Mah. 1597 Cd. No: 12 / 27 06800 Çankaya Ankara",
-      "lat": 39.8834,
-      "lng": 32.755335
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Balgat/Ankara Şubesi",
-      "adres": "Balgat Mah. Ceyhun Atuf Kansu Cd. No: 34 06520 Çankaya Ankar",
-      "lat": 39.903521,
-      "lng": 32.816148
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Dikmen/Ankara Şubesi",
-      "adres": "İlkadım Mah. Dikmen Cd. No: 219 A 06450  Çankaya Ankara ",
-      "lat": 39.88369,
-      "lng": 32.83956
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Saraçoğlu/Ankara Şubesi",
-      "adres": "Devlet Mah. Yahya Galip Cd. No: 1 06420 Çankaya Ankara ",
-      "lat": 39.917596,
-      "lng": 32.848261
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Oran/Ankara Şubesi",
-      "adres": "Oran Mah. Ferit Recai Ertuğrul Cd. No: 2 / 1 06550 Çankaya A",
-      "lat": 39.84732,
-      "lng": 32.828737
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Topraklık/Ankara Şubesi",
-      "adres": "Ön Cebeci Mah. Kıbrıs Cd. No: 22 B 06590 Çankaya Ankara ",
-      "lat": 39.92469,
-      "lng": 32.86851
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Gaziosmanpaşa/Ankara Şubesi",
-      "adres": "Gaziosmanpaşa Mah. Arjantin Cd. No: 11 06680  Çankaya Ankara",
-      "lat": 39.89867,
-      "lng": 32.86527
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Küçükesat/Ankara Şubesi",
-      "adres": "Barbaros Mah. Esat Cd. No: 92 B 06680  Çankaya Ankara ",
-      "lat": 39.90776,
-      "lng": 32.86553
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Balgat/Ankara Kurumsal Şube",
-      "adres": "Kızılırmak Mah. Mevlana Blv. No: 150 B 06530 Çankaya Ankara ",
-      "lat": 39.898597,
-      "lng": 32.812788
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Mithatpaşa/Ankara Şubesi",
-      "adres": "Kocatepe Mah. Mithatpaşa Cd. No: 64 A 06420 Çankaya Ankara ",
-      "lat": 39.91897,
-      "lng": 32.85944
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Çukurambar/Ankara Kurumsal Şube",
-      "adres": "Kızılırmak Mah. Dumlupınar Blv. No: 3 C / 4 06530  Çankaya A",
-      "lat": 39.91105,
-      "lng": 32.81298
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Hoşdere/Ankara Şubesi",
-      "adres": "Aziziye Mah. Hoşdere Cd. No: 113 06690 Çankaya Ankara ",
-      "lat": 39.89127,
-      "lng": 32.84736
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Beytepe/Ankara Şubesi",
-      "adres": "Beytepe Mah. 5387 Cd. No: 1  Çankaya Ankara ",
-      "lat": 39.85529,
-      "lng": 32.71207
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Yenişehir/Ankara Şubesi",
-      "adres": "Kızılay Mah. Atatürk Blv. No: 62 06420 Çankaya Ankara ",
-      "lat": 39.92391,
-      "lng": 32.85432
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Çubuk/Ankara Şubesi",
       "adres": "Cumhuriyet Mah. Atatürk Cd. No: 28 - 06760 Çubuk Ankara ",
       "lat": 40.23883,
       "lng": 33.02863
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Hasanoğlan/Ankara Şubesi",
-      "adres": "Hasanoğlan Bahçelievler Mah. Menderes Blv. No: 82 A 06850 El",
-      "lat": 39.98309,
-      "lng": 33.167641
     },
     {
       "bank_no": 3,
@@ -55342,18 +55342,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Bağlıca/Ankara Şubesi",
-      "adres": "Yeni Bağlıca Mah. Bağlıca Blv. No: 60 H 06790  Etimesgut Ank",
-      "lat": 39.89822,
-      "lng": 32.6434
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Eryaman/Ankara Şubesi",
-      "adres": "Şehit Osman Avcı Mah. Selçuklular Cd. No: 44 G 06820 Etimesg",
-      "lat": 39.986907,
-      "lng": 32.648593
+      "adi": "Hasanoğlan/Ankara Şubesi",
+      "adres": "Hasanoğlan Bahçelievler Mah. Menderes Blv. No: 82 A 06850 El",
+      "lat": 39.98309,
+      "lng": 33.167641
     },
     {
       "bank_no": 3,
@@ -55366,18 +55358,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Şaşmaz/Ankara Şubesi",
-      "adres": "Bahçekapı Mah. Sanayi Blv. No: 15 / 18 06797  Etimesgut Anka",
-      "lat": 39.94026,
-      "lng": 32.71349
+      "adi": "Eryaman/Ankara Şubesi",
+      "adres": "Şehit Osman Avcı Mah. Selçuklular Cd. No: 44 G 06820 Etimesg",
+      "lat": 39.986907,
+      "lng": 32.648593
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Emirler-Etimesgut/Ankara Şubesi",
-      "adres": "Piyade Mah. İstasyon Cd. No: 229 A 06794 Etimesgut Ankara ",
-      "lat": 39.954049,
-      "lng": 32.63431
+      "adi": "Şaşmaz/Ankara Şubesi",
+      "adres": "Bahçekapı Mah. Sanayi Blv. No: 15 / 18 06797  Etimesgut Anka",
+      "lat": 39.94026,
+      "lng": 32.71349
     },
     {
       "bank_no": 3,
@@ -55390,10 +55382,34 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Emirler-Etimesgut/Ankara Şubesi",
+      "adres": "Piyade Mah. İstasyon Cd. No: 229 A 06794 Etimesgut Ankara ",
+      "lat": 39.954049,
+      "lng": 32.63431
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Bağlıca/Ankara Şubesi",
+      "adres": "Yeni Bağlıca Mah. Bağlıca Blv. No: 60 H 06790  Etimesgut Ank",
+      "lat": 39.89822,
+      "lng": 32.6434
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Evren/Ankara Şubesi",
       "adres": "Yeni Mah. Cumhuriyet Cd. No: 91 06770 Evren Ankara ",
       "lat": 39.02321,
       "lng": 33.80689
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "İncek/Ankara Şubesi",
+      "adres": "Kızılcaşar Mah. İncek Şehit Savcı Mehmet Selim Kiraz Blv. No",
+      "lat": 39.83017,
+      "lng": 32.73447
     },
     {
       "bank_no": 3,
@@ -55410,14 +55426,6 @@
       "adres": "Gaziosmanpaşa Mah. Ankara Cd. No: 52 A 06830 Gölbaşı Ankara ",
       "lat": 39.79636,
       "lng": 32.80561
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "İncek/Ankara Şubesi",
-      "adres": "Kızılcaşar Mah. İncek Şehit Savcı Mehmet Selim Kiraz Blv. No",
-      "lat": 39.83017,
-      "lng": 32.73447
     },
     {
       "bank_no": 3,
@@ -55462,46 +55470,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Bağlum/Ankara Şubesi",
-      "adres": "Hisar Mah. Bağlum Blv. No: 16 A 06291 Keçiören Ankara ",
-      "lat": 40.04726,
-      "lng": 32.84231
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ufuktepe/Ankara Şubesi",
-      "adres": "Kanuni Mah. Osmangazi Cd. No: 90 06280 Keçiören Ankara ",
-      "lat": 40.01966,
-      "lng": 32.8587
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Aktepe/Ankara Şubesi",
-      "adres": "Aktepe Mah. Şehit Fevzi Başaran Sk. No: 105 A 06300 Keçiören",
-      "lat": 39.999872,
-      "lng": 32.889405
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Subayevleri/Ankara Şubesi",
-      "adres": "Kavacık Subayevleri Mah. Şehit Ömer Halisdemir Blv. No: 55 0",
-      "lat": 39.96733,
-      "lng": 32.87417
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Etlik/Ankara Şubesi",
-      "adres": "Aşağı Eğlence Mah. Mühendisler Sk. No: 2 A 06010 Keçiören An",
-      "lat": 39.97287,
-      "lng": 32.84033
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "İncirli/Ankara Şubesi",
       "adres": "Çiçekli Mah. Sanatoryum Cd. No: 129 D 06290 Keçiören Ankara ",
       "lat": 39.984315,
@@ -55514,14 +55482,6 @@
       "adres": "Bademlik Mah. Bademlik Yolu Cd. No: 10 A 06300  Keçiören Ank",
       "lat": 40.01065,
       "lng": 32.87645
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Yükseltepe/Ankara Şubesi",
-      "adres": "Sancaktepe Mah. Sivaslılar Cd. No: 6 A 06220  Keçiören Ankar",
-      "lat": 39.99587,
-      "lng": 32.81304
     },
     {
       "bank_no": 3,
@@ -55558,10 +55518,26 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Aktepe/Ankara Şubesi",
+      "adres": "Aktepe Mah. Şehit Fevzi Başaran Sk. No: 105 A 06300 Keçiören",
+      "lat": 39.999872,
+      "lng": 32.889405
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Mecidiye/Ankara Şubesi",
       "adres": "Güçlükaya Mah. Cumhuriyet Cd. No: 11 A 06310  Keçiören Ankar",
       "lat": 39.97858,
       "lng": 32.87063
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yükseltepe/Ankara Şubesi",
+      "adres": "Sancaktepe Mah. Sivaslılar Cd. No: 6 A 06220  Keçiören Ankar",
+      "lat": 39.99587,
+      "lng": 32.81304
     },
     {
       "bank_no": 3,
@@ -55574,6 +55550,38 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Bağlum/Ankara Şubesi",
+      "adres": "Hisar Mah. Bağlum Blv. No: 16 A 06291 Keçiören Ankara ",
+      "lat": 40.04726,
+      "lng": 32.84231
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ufuktepe/Ankara Şubesi",
+      "adres": "Kanuni Mah. Osmangazi Cd. No: 90 06280 Keçiören Ankara ",
+      "lat": 40.01966,
+      "lng": 32.8587
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Subayevleri/Ankara Şubesi",
+      "adres": "Kavacık Subayevleri Mah. Şehit Ömer Halisdemir Blv. No: 55 0",
+      "lat": 39.96733,
+      "lng": 32.87417
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Etlik/Ankara Şubesi",
+      "adres": "Aşağı Eğlence Mah. Mühendisler Sk. No: 2 A 06010 Keçiören An",
+      "lat": 39.97287,
+      "lng": 32.84033
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Kızılcahamam/Ankara Şubesi",
       "adres": "Yenice Mah. Kazım Karabekir Cd. No: 32 A 06890  Kızılcahamam",
       "lat": 40.46905,
@@ -55582,26 +55590,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Yeşilbayır/Ankara Şubesi",
-      "adres": "Yeşilbayır Mah. Sağduyu Cd. No: 1 / 4 06270  Mamak Ankara ",
-      "lat": 39.90798,
-      "lng": 32.95919
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Akdere/Ankara Şubesi",
-      "adres": "Akdere Mah. Mehmet Ali Altın Cd. No: 47 A 06630 Mamak Ankara",
-      "lat": 39.92164,
-      "lng": 32.88557
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Misket Mahallesi/Ankara Şubesi",
-      "adres": "Misket Mah. Anadolu Cd. No: 111 A 06470 Mamak Ankara ",
-      "lat": 39.92584,
-      "lng": 32.91265
+      "adi": "Nato Yolu/Ankara Şubesi",
+      "adres": "Ege Mah. Natoyolu No: 150 A 06270 Mamak Ankara ",
+      "lat": 39.92526,
+      "lng": 32.90964
     },
     {
       "bank_no": 3,
@@ -55622,26 +55614,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Nato Yolu/Ankara Şubesi",
-      "adres": "Ege Mah. Natoyolu No: 150 A 06270 Mamak Ankara ",
-      "lat": 39.92526,
-      "lng": 32.90964
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Mamak/Ankara Şubesi",
       "adres": "Hüseyingazi Mah. Mamak Çarşıiçi Cd. No: 24 A 06260 Mamak Ank",
       "lat": 39.9332,
       "lng": 32.91031
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Saimekadın/Ankara Şubesi",
-      "adres": "Mehtap Mah. Şehit Polis İsmail Özüberk Sk. No: 1 06620  Mama",
-      "lat": 39.93491,
-      "lng": 32.89577
     },
     {
       "bank_no": 3,
@@ -55654,10 +55630,34 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Nallıhan/Ankara Şubesi",
-      "adres": "Aliağa Mah. Namık Kemal Cd. No: 5 06920 Nallıhan Ankara ",
-      "lat": 40.185379,
-      "lng": 31.351085
+      "adi": "Saimekadın/Ankara Şubesi",
+      "adres": "Mehtap Mah. Şehit Polis İsmail Özüberk Sk. No: 1 06620  Mama",
+      "lat": 39.93491,
+      "lng": 32.89577
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Misket Mahallesi/Ankara Şubesi",
+      "adres": "Misket Mah. Anadolu Cd. No: 111 A 06470 Mamak Ankara ",
+      "lat": 39.92584,
+      "lng": 32.91265
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yeşilbayır/Ankara Şubesi",
+      "adres": "Yeşilbayır Mah. Sağduyu Cd. No: 1 / 4 06270  Mamak Ankara ",
+      "lat": 39.90798,
+      "lng": 32.95919
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Akdere/Ankara Şubesi",
+      "adres": "Akdere Mah. Mehmet Ali Altın Cd. No: 47 A 06630 Mamak Ankara",
+      "lat": 39.92164,
+      "lng": 32.88557
     },
     {
       "bank_no": 3,
@@ -55670,10 +55670,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Duatepe-Polatlı/Ankara Şubesi",
-      "adres": "Gülveren Mah. Nasreddin Hoca Blv. No: 25 J 06900 Polatlı Ank",
-      "lat": 39.57312,
-      "lng": 32.13277
+      "adi": "Nallıhan/Ankara Şubesi",
+      "adres": "Aliağa Mah. Namık Kemal Cd. No: 5 06920 Nallıhan Ankara ",
+      "lat": 40.185379,
+      "lng": 31.351085
     },
     {
       "bank_no": 3,
@@ -55694,6 +55694,14 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Duatepe-Polatlı/Ankara Şubesi",
+      "adres": "Gülveren Mah. Nasreddin Hoca Blv. No: 25 J 06900 Polatlı Ank",
+      "lat": 39.57312,
+      "lng": 32.13277
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Pursaklar/Ankara Şubesi",
       "adres": "Özal Blv. No: 31 A 06145 Pursaklar Ankara ",
       "lat": 40.03445,
@@ -55710,14 +55718,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Yenikent/Ankara Şubesi",
-      "adres": "Mustafa Kemal Mah. Cumhuriyet Blv. No: 23 Aa 06946 Sincan An",
-      "lat": 40.00238,
-      "lng": 32.52694
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Sincan/Ankara Şubesi",
       "adres": "Ahi Evran Mah. Ayaş Cd. No: 13 Af 06930 Sincan Ankara ",
       "lat": 39.96927,
@@ -55726,18 +55726,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Plevne Mahallesi/Ankara Şubesi",
-      "adres": "Plevne Mah. Selvi. Cd. No: 4 A 06930  Sincan Ankara ",
-      "lat": 39.96329,
-      "lng": 32.59734
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Başkent Osb/Ankara Ticari Şube",
-      "adres": "Malıköy Başkent Osb 21 Cd. No: 1 / 1 06909 Sincan Ankara ",
-      "lat": 39.808606,
-      "lng": 32.385523
+      "adi": "Yenikent/Ankara Şubesi",
+      "adres": "Mustafa Kemal Mah. Cumhuriyet Blv. No: 23 Aa 06946 Sincan An",
+      "lat": 40.00238,
+      "lng": 32.52694
     },
     {
       "bank_no": 3,
@@ -55746,14 +55738,6 @@
       "adres": "Ahi Evran Osb A. S.O. Blv. No: 1 / Z12 06935 Sincan Ankara ",
       "lat": 39.98155,
       "lng": 32.55754
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Saraycık-Sincan/Ankara Şubesi",
-      "adres": "Pınarbaşı Mah. Vatan Cd. No: 70 B 06930 Sincan Ankara ",
-      "lat": 39.95321,
-      "lng": 32.57733
     },
     {
       "bank_no": 3,
@@ -55774,122 +55758,34 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Plevne Mahallesi/Ankara Şubesi",
+      "adres": "Plevne Mah. Selvi. Cd. No: 4 A 06930  Sincan Ankara ",
+      "lat": 39.96329,
+      "lng": 32.59734
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Başkent Osb/Ankara Ticari Şube",
+      "adres": "Malıköy Başkent Osb 21 Cd. No: 1 / 1 06909 Sincan Ankara ",
+      "lat": 39.808606,
+      "lng": 32.385523
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Saraycık-Sincan/Ankara Şubesi",
+      "adres": "Pınarbaşı Mah. Vatan Cd. No: 70 B 06930 Sincan Ankara ",
+      "lat": 39.95321,
+      "lng": 32.57733
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Şereflikoçhisar/Ankara Şubesi",
       "adres": "Sarıkaya Mah. İsmet Paşa Cd. No: 69 06950  Şereflikoçhisar A",
       "lat": 38.93747,
       "lng": 33.54526
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Gazimahallesi/Ankara Şubesi",
-      "adres": "Emniyet Mah. Silahtar Cd. No: 58 C 06560 Yenimahalle Ankara ",
-      "lat": 39.94292,
-      "lng": 32.81744
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Batıkent/Ankara Şubesi",
-      "adres": "Kentkoop Mah. 1844 Cd. No: 36 / 17 06370 Yenimahalle Ankara ",
-      "lat": 39.965123,
-      "lng": 32.729315
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Meydan-Batıkent/Ankara Şubesi",
-      "adres": "Kentkoop Mah. Batıkent Blv. No: 255 / 23 06370  Yenimahalle ",
-      "lat": 39.96814,
-      "lng": 32.71629
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Lalegül/Ankara Şubesi",
-      "adres": "Demetgül Mah. Prof.Dr.Haydar Baş Cd. No: 103 A 06200 Yenimah",
-      "lat": 39.95988,
-      "lng": 32.79085
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Çakırlar/Ankara Şubesi",
-      "adres": "Kardelen Mah. Şehit Kaymakam Muhammed Fatih Safitürk Blv. No",
-      "lat": 39.98567,
-      "lng": 32.69406
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Çarşı-Yenimahalle/Ankara Şubesi",
-      "adres": "Gayret Mah. İvedik Cd. No: 35 / 9 06170 Yenimahalle Ankara ",
-      "lat": 39.96362,
-      "lng": 32.80545
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ostim Bulvar/Ankara Şubesi",
-      "adres": "Ostim Osb 100. Yıl Blv. No: 42 06374 Yenimahalle Ankara ",
-      "lat": 39.96707,
-      "lng": 32.74663
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Cumhurbaşkanlığı/Ankara Şubesi",
-      "adres": "Cumhurbaşkanlığı Külliyesi Nolu Kapı Beştepe Mah. Cumhurbaşk",
-      "lat": 39.92695,
-      "lng": 32.79721
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ostim/Ankara Şubesi",
-      "adres": "Ostim Osb 100.Yıl Blv. No: 1 / 2 06374  Yenimahalle Ankara ",
-      "lat": 39.97287,
-      "lng": 32.74634
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Yenimahalle/Ankara Şubesi",
-      "adres": "Yeniçağ Mah. Ragıp Tüzün Cd. No: 132 06170 Yenimahalle Ankar",
-      "lat": 39.96567,
-      "lng": 32.81294
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ostim/Ankara Ticari Şube",
-      "adres": "Macun Mah. Anadolu Blv. No: 5 / 10 06105 Yenimahalle Ankara ",
-      "lat": 39.95327,
-      "lng": 32.77054
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Demetevler/Ankara Şubesi",
-      "adres": "Mehmet Akif Ersoy Mah. Vatan Cd. No: 96 A 06200 Yenimahalle ",
-      "lat": 39.9704909,
-      "lng": 32.7799915
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Karşıyaka/Ankara Şubesi",
-      "adres": "Demetlale Mah. 406 Cd. No: 7 / 3 06200 Yenimahalle Ankara ",
-      "lat": 39.96667,
-      "lng": 32.79128
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "İvedik/Ankara Şubesi",
-      "adres": "İvedikosb Melih Gökçek Blv. No: 18 / 10 06378 Yenimahalle An",
-      "lat": 39.99118,
-      "lng": 32.74622
     },
     {
       "bank_no": 3,
@@ -55918,6 +55814,118 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Çakırlar/Ankara Şubesi",
+      "adres": "Kardelen Mah. Şehit Kaymakam Muhammed Fatih Safitürk Blv. No",
+      "lat": 39.98567,
+      "lng": 32.69406
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Çarşı-Yenimahalle/Ankara Şubesi",
+      "adres": "Gayret Mah. İvedik Cd. No: 35 / 9 06170 Yenimahalle Ankara ",
+      "lat": 39.96362,
+      "lng": 32.80545
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "İvedik/Ankara Şubesi",
+      "adres": "İvedikosb Melih Gökçek Blv. No: 18 / 10 06378 Yenimahalle An",
+      "lat": 39.99118,
+      "lng": 32.74622
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Karşıyaka/Ankara Şubesi",
+      "adres": "Demetlale Mah. 406 Cd. No: 7 / 3 06200 Yenimahalle Ankara ",
+      "lat": 39.96667,
+      "lng": 32.79128
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Demetevler/Ankara Şubesi",
+      "adres": "Mehmet Akif Ersoy Mah. Vatan Cd. No: 96 A 06200 Yenimahalle ",
+      "lat": 39.9704909,
+      "lng": 32.7799915
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ostim Bulvar/Ankara Şubesi",
+      "adres": "Ostim Osb 100. Yıl Blv. No: 42 06374 Yenimahalle Ankara ",
+      "lat": 39.96707,
+      "lng": 32.74663
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Lalegül/Ankara Şubesi",
+      "adres": "Demetgül Mah. Prof.Dr.Haydar Baş Cd. No: 103 A 06200 Yenimah",
+      "lat": 39.95988,
+      "lng": 32.79085
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Meydan-Batıkent/Ankara Şubesi",
+      "adres": "Kentkoop Mah. Batıkent Blv. No: 255 / 23 06370  Yenimahalle ",
+      "lat": 39.96814,
+      "lng": 32.71629
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Batıkent/Ankara Şubesi",
+      "adres": "Kentkoop Mah. 1844 Cd. No: 36 / 17 06370 Yenimahalle Ankara ",
+      "lat": 39.965123,
+      "lng": 32.729315
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Gazimahallesi/Ankara Şubesi",
+      "adres": "Emniyet Mah. Silahtar Cd. No: 58 C 06560 Yenimahalle Ankara ",
+      "lat": 39.94292,
+      "lng": 32.81744
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Yenimahalle/Ankara Şubesi",
+      "adres": "Yeniçağ Mah. Ragıp Tüzün Cd. No: 132 06170 Yenimahalle Ankar",
+      "lat": 39.96567,
+      "lng": 32.81294
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ostim/Ankara Şubesi",
+      "adres": "Ostim Osb 100.Yıl Blv. No: 1 / 2 06374  Yenimahalle Ankara ",
+      "lat": 39.97287,
+      "lng": 32.74634
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Cumhurbaşkanlığı/Ankara Şubesi",
+      "adres": "Cumhurbaşkanlığı Külliyesi Nolu Kapı Beştepe Mah. Cumhurbaşk",
+      "lat": 39.92695,
+      "lng": 32.79721
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ostim/Ankara Ticari Şube",
+      "adres": "Macun Mah. Anadolu Blv. No: 5 / 10 06105 Yenimahalle Ankara ",
+      "lat": 39.95327,
+      "lng": 32.77054
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Akseki/Antalya Şubesi",
       "adres": "Demirciler Mah. Ömer Duruk Cd. No: 8 B 07630  Akseki Antalya",
       "lat": 37.04693,
@@ -55930,6 +55938,14 @@
       "adres": "Macun Mah. İsmail Ogan Cd. No: 37 A 07112 Aksu Antalya ",
       "lat": 36.95204,
       "lng": 30.84596
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Konaklı-Alanya/Antalya Şubesi",
+      "adres": "Konaklı Mah. Konaklı Vatan Cd. No: 1 A 07410 Alanya Antalya ",
+      "lat": 36.59127,
+      "lng": 31.86036
     },
     {
       "bank_no": 3,
@@ -55950,6 +55966,14 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Alanya/Antalya Ticari Şube",
+      "adres": "Sugözü Mah. Keykubat Blv. No: 19 A 07400 Alanya Antalya ",
+      "lat": 36.55732,
+      "lng": 31.99079
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Oba-Alanya/Antalya Şubesi",
       "adres": "Oba Mah. Oba Çevre Yolu Cd. No: 8 A 07400 Alanya Antalya ",
       "lat": 36.5403,
@@ -55962,22 +55986,6 @@
       "adres": "Çarşı Mah. İzzet Azakoğlu Cd. No: 50 07400 Alanya Antalya ",
       "lat": 36.54153,
       "lng": 32.00077
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Konaklı-Alanya/Antalya Şubesi",
-      "adres": "Konaklı Mah. Konaklı Vatan Cd. No: 1 A 07410 Alanya Antalya ",
-      "lat": 36.59127,
-      "lng": 31.86036
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Alanya/Antalya Ticari Şube",
-      "adres": "Sugözü Mah. Keykubat Blv. No: 19 A 07400 Alanya Antalya ",
-      "lat": 36.55732,
-      "lng": 31.99079
     },
     {
       "bank_no": 3,
@@ -56006,18 +56014,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Turunçova-Finike/Antalya Şubesi",
-      "adres": "Turunçova Mah. Cumhuriyet Cd. No: 2 - 07740 Finike Antalya ",
-      "lat": 36.35149,
-      "lng": 30.13413
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Finike/Antalya Şubesi",
       "adres": "Yeni Mah. 542 Sk. No: 2 - / A- 07740  Finike Antalya ",
       "lat": 36.29976,
       "lng": 30.14712
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Turunçova-Finike/Antalya Şubesi",
+      "adres": "Turunçova Mah. Cumhuriyet Cd. No: 2 - 07740 Finike Antalya ",
+      "lat": 36.35149,
+      "lng": 30.13413
     },
     {
       "bank_no": 3,
@@ -56046,6 +56054,14 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Kalkan/Antalya Şubesi",
+      "adres": "Kalkan Mah. Şehitler No: 18 07960 Kaş Antalya ",
+      "lat": 36.26847,
+      "lng": 29.41238
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Kaş/Antalya Şubesi",
       "adres": "Andifli Mah. Andifli Atatürk Blv. No: 19 07580  Kaş Antalya ",
       "lat": 36.20078,
@@ -56062,10 +56078,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Kalkan/Antalya Şubesi",
-      "adres": "Kalkan Mah. Şehitler No: 18 07960 Kaş Antalya ",
-      "lat": 36.26847,
-      "lng": 29.41238
+      "adi": "Tekirova/Antalya Şubesi",
+      "adres": "Tekirova Mah. Mustafa Kemal Atatürk Blv. No: 5 A 07995  Keme",
+      "lat": 36.50104,
+      "lng": 30.52663
     },
     {
       "bank_no": 3,
@@ -56078,10 +56094,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Tekirova/Antalya Şubesi",
-      "adres": "Tekirova Mah. Mustafa Kemal Atatürk Blv. No: 5 A 07995  Keme",
-      "lat": 36.50104,
-      "lng": 30.52663
+      "adi": "Yeni Sanayi Sitesi/Antalya Şubesi",
+      "adres": "Şafak Mah. 5007 Sk. No: 48 / 1 07220  Kepez Antalya ",
+      "lat": 36.9201,
+      "lng": 30.64161
     },
     {
       "bank_no": 3,
@@ -56094,18 +56110,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Yeni Sanayi Sitesi/Antalya Şubesi",
-      "adres": "Şafak Mah. 5007 Sk. No: 48 / 1 07220  Kepez Antalya ",
-      "lat": 36.9201,
-      "lng": 30.64161
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Yenihal/Antalya Şubesi",
       "adres": "Göksu Mah. Altınova Blv. No: 20 / 1 07260  Kepez Antalya ",
       "lat": 36.91981,
       "lng": 30.74523
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Dokuma/Antalya Şubesi",
+      "adres": "Zafer Mah. Mehmet Akif Cd. No: 127 A 07025  Kepez Antalya ",
+      "lat": 36.91531,
+      "lng": 30.69228
     },
     {
       "bank_no": 3,
@@ -56126,18 +56142,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Dokuma/Antalya Şubesi",
-      "adres": "Zafer Mah. Mehmet Akif Cd. No: 127 A 07025  Kepez Antalya ",
-      "lat": 36.91531,
-      "lng": 30.69228
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Konyaaltı/Antalya Şubesi",
-      "adres": "Arapsuyu Mah. Atatürk Blv. No: 47 C 07070  Konyaaltı Antalya",
-      "lat": 36.87674,
-      "lng": 30.64554
+      "adi": "Uncalı/Antalya Şubesi",
+      "adres": "Uncalı Mah. Gazi Mustafa Kemal Blv. No: 121 07070 Konyaaltı ",
+      "lat": 36.881397,
+      "lng": 30.625784
     },
     {
       "bank_no": 3,
@@ -56150,10 +56158,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Uncalı/Antalya Şubesi",
-      "adres": "Uncalı Mah. Gazi Mustafa Kemal Blv. No: 121 07070 Konyaaltı ",
-      "lat": 36.881397,
-      "lng": 30.625784
+      "adi": "Konyaaltı/Antalya Şubesi",
+      "adres": "Arapsuyu Mah. Atatürk Blv. No: 47 C 07070  Konyaaltı Antalya",
+      "lat": 36.87674,
+      "lng": 30.64554
     },
     {
       "bank_no": 3,
@@ -56190,10 +56198,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Çağlayan-Manavgat/Antalya Şubesi",
-      "adres": "A. Pazarcı Mah. Zübeyde Hanım Cd. No: 38 / Z01 07600 Manavga",
-      "lat": 36.78338,
-      "lng": 31.45678
+      "adi": "Side-Manavgat/Antalya Şubesi",
+      "adres": "Side Mah. 1003_2 Sk. No:  07330 Manavgat Antalya ",
+      "lat": 36.779443,
+      "lng": 31.398883
     },
     {
       "bank_no": 3,
@@ -56206,18 +56214,74 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Side-Manavgat/Antalya Şubesi",
-      "adres": "Side Mah. 1003_2 Sk. No:  07330 Manavgat Antalya ",
-      "lat": 36.779443,
-      "lng": 31.398883
+      "adi": "Çağlayan-Manavgat/Antalya Şubesi",
+      "adres": "A. Pazarcı Mah. Zübeyde Hanım Cd. No: 38 / Z01 07600 Manavga",
+      "lat": 36.78338,
+      "lng": 31.45678
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Soğuksu/Antalya Şubesi",
-      "adres": "Soğuksu Mah. Kazım Karabekir Cd. No: 17 A 07100 Muratpaşa An",
-      "lat": 36.8938,
-      "lng": 30.68013
+      "adi": "Güllük/Antalya Şubesi",
+      "adres": "Altındağ Mah. Güllük Cd. No: 71 A 07050 Muratpaşa Antalya ",
+      "lat": 36.89045,
+      "lng": 30.69482
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Meydan/Antalya Şubesi",
+      "adres": "Çaybaşı Mah. Ali Çetinkaya Cd. No: 40 07100  Muratpaşa Antal",
+      "lat": 36.8883,
+      "lng": 30.72189
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Özgürlük Bulvarı/Antalya Şubesi",
+      "adres": "Fener Mah. Bülent Ecevit Blv. No: 93 A 07200 Muratpaşa Antal",
+      "lat": 36.85783,
+      "lng": 30.76249
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Muratpaşa/Antalya Şubesi",
+      "adres": "Etiler Mah. Adnan Menderes Blv. No: 47 07100 Muratpaşa Antal",
+      "lat": 36.89591,
+      "lng": 30.70821
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Antalya Ticari Şube",
+      "adres": "Tarım Mah. Aspendos Blv. No: 78 C 07200 Muratpaşa Antalya ",
+      "lat": 36.889085,
+      "lng": 30.742257
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Antalya Şubesi",
+      "adres": "Barbaros Mah. Atatürk Cd. No: 26 07100 Muratpaşa Antalya ",
+      "lat": 36.88625,
+      "lng": 30.70817
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Aspendos Bulvarı/Antalya Şubesi",
+      "adres": "Tarım Mah. Aspendos Blv. No: 78 E 07200 Muratpaşa Antalya ",
+      "lat": 36.88913,
+      "lng": 30.742431
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Antalya Kurumsal Şube",
+      "adres": "Tarım Mah. Aspendos Blv. No: 78 A 07200  Muratpaşa Antalya ",
+      "lat": 36.88903,
+      "lng": 30.74211
     },
     {
       "bank_no": 3,
@@ -56238,10 +56302,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Özgürlük Bulvarı/Antalya Şubesi",
-      "adres": "Fener Mah. Bülent Ecevit Blv. No: 93 A 07200 Muratpaşa Antal",
-      "lat": 36.85783,
-      "lng": 30.76249
+      "adi": "Soğuksu/Antalya Şubesi",
+      "adres": "Soğuksu Mah. Kazım Karabekir Cd. No: 17 A 07100 Muratpaşa An",
+      "lat": 36.8938,
+      "lng": 30.68013
     },
     {
       "bank_no": 3,
@@ -56254,14 +56318,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Meydan/Antalya Şubesi",
-      "adres": "Çaybaşı Mah. Ali Çetinkaya Cd. No: 40 07100  Muratpaşa Antal",
-      "lat": 36.8883,
-      "lng": 30.72189
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Lara/Antalya Şubesi",
       "adres": "Şirinyalı Mah. İsmet Gökşen Cd. No: 30 C 07160 Muratpaşa Ant",
       "lat": 36.86066,
@@ -56270,58 +56326,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Güllük/Antalya Şubesi",
-      "adres": "Altındağ Mah. Güllük Cd. No: 71 A 07050 Muratpaşa Antalya ",
-      "lat": 36.89045,
-      "lng": 30.69482
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Antalya Ticari Şube",
-      "adres": "Tarım Mah. Aspendos Blv. No: 78 C 07200 Muratpaşa Antalya ",
-      "lat": 36.889085,
-      "lng": 30.742257
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Muratpaşa/Antalya Şubesi",
-      "adres": "Etiler Mah. Adnan Menderes Blv. No: 47 07100 Muratpaşa Antal",
-      "lat": 36.89591,
-      "lng": 30.70821
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Antalya Kurumsal Şube",
-      "adres": "Tarım Mah. Aspendos Blv. No: 78 A 07200  Muratpaşa Antalya ",
-      "lat": 36.88903,
-      "lng": 30.74211
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Aspendos Bulvarı/Antalya Şubesi",
-      "adres": "Tarım Mah. Aspendos Blv. No: 78 E 07200 Muratpaşa Antalya ",
-      "lat": 36.88913,
-      "lng": 30.742431
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Antalya Şubesi",
-      "adres": "Barbaros Mah. Atatürk Cd. No: 26 07100 Muratpaşa Antalya ",
-      "lat": 36.88625,
-      "lng": 30.70817
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Gebiz-Serik/Antalya Şubesi",
-      "adres": "Gebiz Mah. 35. Sk. No: 10 07500 Serik Antalya ",
-      "lat": 37.1044,
-      "lng": 30.93968
+      "adi": "Belek Caddesi-Serik/Antalya Şubesi",
+      "adres": "Orta Mah. Belek Cd. No: 17 / 1 07500 Serik Antalya ",
+      "lat": 36.91111,
+      "lng": 31.08181
     },
     {
       "bank_no": 3,
@@ -56334,10 +56342,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Belek Caddesi-Serik/Antalya Şubesi",
-      "adres": "Orta Mah. Belek Cd. No: 17 / 1 07500 Serik Antalya ",
-      "lat": 36.91111,
-      "lng": 31.08181
+      "adi": "Gebiz-Serik/Antalya Şubesi",
+      "adres": "Gebiz Mah. 35. Sk. No: 10 07500 Serik Antalya ",
+      "lat": 37.1044,
+      "lng": 30.93968
     },
     {
       "bank_no": 3,
@@ -56583,9 +56591,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Kuşadası/Aydın Şubesi",
-      "adres": "Dağ Mah. B.Hayrettin Paşa Blv. No: 14 09400 Kuşadası Aydın ",
-      "lat": 37.85957,
-      "lng": 27.25767
+      "adres": "Dağ Mah. B.Hayrettin Paşa Blv. No: 14 09400  Kuşadası Aydın ",
+      "lat": 37.85974,
+      "lng": 27.25762
     },
     {
       "bank_no": 3,
@@ -56887,7 +56895,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Susurluk/Balıkesir Şubesi",
-      "adres": "Han Mah. Okullar Cd. No: 1 10600  Susurluk Balıkesir ",
+      "adres": "Han Mah. Okullar Cd. No: 13 A 10600 Susurluk Balıkesir ",
       "lat": 39.91428,
       "lng": 28.15662
     },
@@ -57575,7 +57583,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Üçevler/Bursa Şubesi",
-      "adres": "Üçevler Mah. 1.Dumlupınar Cd. No: 2 / 10 16120  Nilüfer Burs",
+      "adres": "Üçevler Mah. 1.Dumlupınar Cd. No: 4 B / 3 16120 Nilüfer Burs",
       "lat": 40.20088,
       "lng": 28.94854
     },
@@ -57951,7 +57959,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Kurşunlu/Çankırı Şubesi",
-      "adres": "Cömertler Mah. Hasan Ceylan Cd. No: 3 / A 18300 Kurşunlu Çan",
+      "adres": "Cömertler Mah. Atatürk Cd. No: 69 18300 Kurşunlu Çankırı ",
       "lat": 40.84044,
       "lng": 33.26164
     },
@@ -58254,14 +58262,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Bakırlı/Denizli Şubesi",
-      "adres": "Akçeşme Mah. Menderes Blv. No: 140 20020  Merkezefendi Deniz",
-      "lat": 37.80669,
-      "lng": 29.0719
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Denizli Şubesi",
       "adres": "Saraylar Mah. Gazi Mustafa Kemal Blv. No: 74 20010 Merkezefe",
       "lat": 37.781467,
@@ -58278,18 +58278,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Bayramyeri/Denizli Şubesi",
-      "adres": "Sırakapılar Mah. Prof.Dr.Nusret H.Fişek Sk. No: 4 20010 Merk",
-      "lat": 37.78138,
-      "lng": 29.08312
+      "adi": "Bakırlı/Denizli Şubesi",
+      "adres": "Akçeşme Mah. Menderes Blv. No: 140 20020  Merkezefendi Deniz",
+      "lat": 37.80669,
+      "lng": 29.0719
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Pamukkale/Denizli Şubesi",
-      "adres": "Topraklık Mah. Halk Cd. No: 26 A 20150 Pamukkale Denizli ",
-      "lat": 37.78307,
-      "lng": 29.09025
+      "adi": "Bayramyeri/Denizli Şubesi",
+      "adres": "Sırakapılar Mah. Prof.Dr.Nusret H.Fişek Sk. No: 4 20010 Merk",
+      "lat": 37.78138,
+      "lng": 29.08312
     },
     {
       "bank_no": 3,
@@ -58314,6 +58314,14 @@
       "adres": "15 Mayıs Mah. Gazi Mustafa Kemal Blv. No: 79 20150  Pamukkal",
       "lat": 37.77529,
       "lng": 29.08654
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Pamukkale/Denizli Şubesi",
+      "adres": "Topraklık Mah. Halk Cd. No: 26 A 20150 Pamukkale Denizli ",
+      "lat": 37.78307,
+      "lng": 29.09025
     },
     {
       "bank_no": 3,
@@ -58350,14 +58358,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Kayapınar/Diyarbakır Şubesi",
-      "adres": "Bağcılar Mah. Urfa Blv. No: 89 21050 Bağlar Diyarbakır ",
-      "lat": 37.92984,
-      "lng": 40.18229
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "3.Sanayi/Diyarbakır Şubesi",
       "adres": "Bağcılar Mah. Urfa Blv. No: 215 C 21050 Bağlar Diyarbakır ",
       "lat": 37.91781,
@@ -58366,18 +58366,26 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Bağlar/Diyarbakır Şubesi",
-      "adres": "Selahattin Eyyubi Mah. Turgut Özal No: 66 /1A 21050 Bağlar D",
-      "lat": 37.931579,
-      "lng": 40.199162
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Bağcılar/Diyarbakır Şubesi",
       "adres": "Bağcılar Mah. Kamışlo Blv. No: 30 Cb 21050 Bağlar Diyarbakır",
       "lat": 37.91442,
       "lng": 40.16503
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Kayapınar/Diyarbakır Şubesi",
+      "adres": "Bağcılar Mah. Urfa Blv. No: 89 21050 Bağlar Diyarbakır ",
+      "lat": 37.92984,
+      "lng": 40.18229
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Bağlar/Diyarbakır Şubesi",
+      "adres": "Selahattin Eyyubi Mah. Turgut Özal No: 66 /1A 21050 Bağlar D",
+      "lat": 37.931579,
+      "lng": 40.199162
     },
     {
       "bank_no": 3,
@@ -58582,18 +58590,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Düzce Şubesi",
-      "adres": "Camikebir Mah. İstanbul Cd. No: 31 81010 Düzce ",
-      "lat": 40.83975,
-      "lng": 31.15701
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Konuralp/Düzce Şubesi",
       "adres": "Uzunmustafa Mah. Kuyumcuzade Blv. No: 68 81010 Düzce ",
       "lat": 40.84281,
       "lng": 31.15112
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Düzce Şubesi",
+      "adres": "Camikebir Mah. İstanbul Cd. No: 31 81010 Düzce ",
+      "lat": 40.83975,
+      "lng": 31.15701
     },
     {
       "bank_no": 3,
@@ -58766,6 +58774,14 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Gazi Caddesi/Elazığ Şubesi",
+      "adres": "Nail Bey Mah. Gazi Cd. No: 1 / 1 23100 Elazığ ",
+      "lat": 38.674765,
+      "lng": 39.22226
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Fırat/Elazığ Şubesi",
       "adres": "Üniversite Mah. Zübeyde Hanım Cd. No: 24 B 23100 Elazığ ",
       "lat": 38.67567,
@@ -58774,10 +58790,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Gazi Caddesi/Elazığ Şubesi",
-      "adres": "Nail Bey Mah. Gazi Cd. No: 1 / 1 23100 Elazığ ",
-      "lat": 38.674765,
-      "lng": 39.22226
+      "adi": "Harput/Elazığ Şubesi",
+      "adres": "Cumhuriyet Mah. Malatya Cd. No: 22 C 23270  Elazığ ",
+      "lat": 38.66922,
+      "lng": 39.18395
     },
     {
       "bank_no": 3,
@@ -58794,14 +58810,6 @@
       "adres": "Kırklar Mah. Seyda Molla Bahri Blv. No: 1 / 5 23300  Elazığ ",
       "lat": 38.67766,
       "lng": 39.2446
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Harput/Elazığ Şubesi",
-      "adres": "Cumhuriyet Mah. Malatya Cd. No: 22 C 23270 Elazığ ",
-      "lat": 38.66922,
-      "lng": 39.18395
     },
     {
       "bank_no": 3,
@@ -58854,18 +58862,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "13 Şubat/Erzincan Şubesi",
-      "adres": "Atatürk Mah. Muhsin Yazıcıoğlu Cd. No: 16 A 24000 Erzincan ",
-      "lat": 39.74912,
-      "lng": 39.4923
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Erzincan Şubesi",
       "adres": "Atatürk Mah. Kırklar Cd. No: 10 A 24000 Erzincan ",
       "lat": 39.74867,
       "lng": 39.49077
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "13 Şubat/Erzincan Şubesi",
+      "adres": "Atatürk Mah. Muhsin Yazıcıoğlu Cd. No: 16 A 24000 Erzincan ",
+      "lat": 39.74912,
+      "lng": 39.4923
     },
     {
       "bank_no": 3,
@@ -59070,14 +59078,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "İstasyon/Erzurum Şubesi",
-      "adres": "Ömer Nasuhi Bilmen Mah. 50.Yıl Cd. No: 1 25100  Yakutiye Erz",
-      "lat": 39.91331,
-      "lng": 41.26676
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Cumhuriyet/Erzurum Şubesi",
       "adres": "Rabia Ana Mah. Cumhuriyet Cd. No: 37 25100  Yakutiye Erzurum",
       "lat": 39.90644,
@@ -59090,6 +59090,14 @@
       "adres": "Kurtuluş Mah. 14. Sanayi Sk. No: 6 B 25100 Yakutiye Erzurum ",
       "lat": 39.9279,
       "lng": 41.28343
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "İstasyon/Erzurum Şubesi",
+      "adres": "Ömer Nasuhi Bilmen Mah. 50.Yıl Cd. No: 1 25100  Yakutiye Erz",
+      "lat": 39.91331,
+      "lng": 41.26676
     },
     {
       "bank_no": 3,
@@ -59158,10 +59166,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Ertaş Caddesi/Eskişehir Şubesi",
-      "adres": "Emek Mah. Ertaş Cd. No: 153 A 26004 Odunpazarı Eskişehir ",
-      "lat": 39.75184,
-      "lng": 30.5684
+      "adi": "Eskişehir Ticari Şube",
+      "adres": "75. Yıl (Sultandere) Mah. 1.Cadde (Küçük Org. Sanayi) Cd. No",
+      "lat": 39.73935,
+      "lng": 30.62748
     },
     {
       "bank_no": 3,
@@ -59174,6 +59182,14 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Ertaş Caddesi/Eskişehir Şubesi",
+      "adres": "Emek Mah. Ertaş Cd. No: 153 A 26004 Odunpazarı Eskişehir ",
+      "lat": 39.75184,
+      "lng": 30.5684
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Sanayi Sitesi/Eskişehir Şubesi",
       "adres": "75.Yıl (Sultandere) Mah. 1.Cadde (Küçük Org. Sanayi) Cd. No:",
       "lat": 39.73892,
@@ -59182,10 +59198,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Eskişehir Ticari Şube",
-      "adres": "75. Yıl (Sultandere) Mah. 1.Cadde (Küçük Org. Sanayi) Cd. No",
-      "lat": 39.73935,
-      "lng": 30.62748
+      "adi": "Vişnelik/Eskişehir Şubesi",
+      "adres": "Vişnelik Mah. Öğretmenler Cd. No: 48 26020 Odunpazarı Eskişe",
+      "lat": 39.76768,
+      "lng": 30.50775
     },
     {
       "bank_no": 3,
@@ -59214,14 +59230,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Vişnelik/Eskişehir Şubesi",
-      "adres": "Vişnelik Mah. Öğretmenler Cd. No: 48 26020 Odunpazarı Eskişe",
-      "lat": 39.76768,
-      "lng": 30.50775
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Sarıcakaya/Eskişehir Şubesi",
       "adres": "Şube Tadilatı Neoeniyle Geçici Hizmet Binası Sarıkaya Mah. H",
       "lat": 40.03748,
@@ -59246,10 +59254,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Birlik Caddesi/Eskişehir Şubesi",
-      "adres": "Çamlıca Mah. Birlik Cd. No: 33 A 26180  Tepebaşı Eskişehir ",
-      "lat": 39.77562,
-      "lng": 30.46899
+      "adi": "Hasan Polatkan/Eskişehir Şubesi",
+      "adres": "Mustafa Kemal Paşa Mah. Hasan Polatkan Cd. No: 9 A 26120 Tep",
+      "lat": 39.77695,
+      "lng": 30.52422
     },
     {
       "bank_no": 3,
@@ -59278,10 +59286,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Hasan Polatkan/Eskişehir Şubesi",
-      "adres": "Mustafa Kemal Paşa Mah. Hasan Polatkan Cd. No: 9 A 26120 Tep",
-      "lat": 39.77695,
-      "lng": 30.52422
+      "adi": "Birlik Caddesi/Eskişehir Şubesi",
+      "adres": "Çamlıca Mah. Birlik Cd. No: 33 A 26180  Tepebaşı Eskişehir ",
+      "lat": 39.77562,
+      "lng": 30.46899
     },
     {
       "bank_no": 3,
@@ -59551,7 +59559,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Görele/Giresun Şubesi",
-      "adres": "Hendekbaşı Mah. Salih Sinirlioğlu Cd. No: 17 28800  Görele G",
+      "adres": "Hendekbaşı Mah. Salih Sinirlioğlu Cd. No: 64 28800 Görele Gi",
       "lat": 41.03102,
       "lng": 39.00614
     },
@@ -59719,49 +59727,49 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Altınözü/Hatay Şubesi",
-      "adres": "Yenişehir Mah. Atatürk Cd. No: 3 31750 Altınözü Hatay ",
-      "lat": 36.11546,
-      "lng": 36.24701
+      "adres": "Yenişehir Mah. Atatürk Cd. No: 3 31750  Altınözü Hatay ",
+      "lat": 36.11534,
+      "lng": 36.24698
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Antakya Şubesi",
-      "adres": "Ekinci Mah. Çevre Yolu Cd. No: 186 /1 31001 Antakya Hatay ",
-      "lat": 36.24843,
-      "lng": 36.15954
+      "adres": "Ekinci Mah. Çevre Yolu Cd. No: 186 /1 31001  Antakya Hatay ",
+      "lat": 36.24837,
+      "lng": 36.1595
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Saray/Hatay Şubesi",
       "adres": "Güzelburç Mah. E5 Karayolu Cd. No: 1 31060  Antakya Hatay ",
-      "lat": 36.26472,
-      "lng": 36.18454
+      "lat": 36.26466,
+      "lng": 36.1845
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "İskenderun/Hatay Şubesi",
-      "adres": "Karaağaç Konarlı Mah. Uğur Mumcu 9 Cd. No: 333 / 1 31290 Ars",
-      "lat": 36.57862,
-      "lng": 36.13931
+      "adres": "Karaağaç Konarlı Mah. Uğur Mumcu 9 Cd. No: 333 / 1 31290  Ar",
+      "lat": 36.57836,
+      "lng": 36.13915
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Arsuz/Hatay Şubesi",
       "adres": "Uluçınar Mah. Yıldızlar Cd. No: 33 A 31225  Arsuz Hatay ",
-      "lat": 36.4086,
-      "lng": 35.89043
+      "lat": 36.40848,
+      "lng": 35.89062
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Belen/Hatay Şubesi",
-      "adres": "Tc Ziraat Bankası Aş Belen Şubesi Bakras Mah. Maraşal Çakmak",
-      "lat": 36.492123,
-      "lng": 36.192344
+      "adres": "Bakras Mah. Maraşal Çakmak Cd. No: 95 A 31350  Belen Hatay ",
+      "lat": 36.49217,
+      "lng": 36.19229
     },
     {
       "bank_no": 3,
@@ -59775,9 +59783,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Dörtyol/Hatay Şubesi",
-      "adres": "Numune Evler Mah. İstasyon Cd. No: 6 / 1 31600 Dörtyol Hatay",
-      "lat": 36.83436,
-      "lng": 36.22693
+      "adres": "Numune Evler Mah. İstasyon Cd. No: 6 / 1 31600  Dörtyol Hata",
+      "lat": 36.83434,
+      "lng": 36.22683
     },
     {
       "bank_no": 3,
@@ -59808,16 +59816,16 @@
       "bank_name": "Ziraat Bankası",
       "adi": "Şehitpamir-İskenderun/Hatay Şubesi",
       "adres": "Mustafa Kemal Mah. İbrahim Karaoğlanoğlu Cd. No: 130 /2 3123",
-      "lat": 36.56632,
-      "lng": 36.15689
+      "lat": 36.56644,
+      "lng": 36.1578
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Meydan-İskenderun/Hatay Şubesi",
-      "adres": "Çay Mah. Tayfursökmen Blv. No: 2 C 31200 İskenderun Hatay ",
-      "lat": 36.58572,
-      "lng": 36.17534
+      "adres": "Çay Mah. Tayfur Sökmen Blv. No: 2 A 31300  İskenderun Hatay ",
+      "lat": 36.58574,
+      "lng": 36.17504
     },
     {
       "bank_no": 3,
@@ -59831,17 +59839,17 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Kumlu/Hatay Şubesi",
-      "adres": "Cumhuriyet Mah. Atatürk Cd. No: 48 /2 31520 Kumlu Hatay ",
-      "lat": 36.36478,
-      "lng": 36.45364
+      "adres": "Fevzi Çakmak Mah. Yavuz Cd. No: 78 A 31520  Kumlu Hatay ",
+      "lat": 36.36429,
+      "lng": 36.45627
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Payas/Hatay Şubesi",
       "adres": "Yıldırım Beyazıt Mah. Şehit Yüzbaşı Ali Oğuz Blv. No: 90 319",
-      "lat": 36.76174,
-      "lng": 36.2156
+      "lat": 36.7617,
+      "lng": 36.21567
     },
     {
       "bank_no": 3,
@@ -59855,17 +59863,17 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Samandağ/Hatay Şubesi",
-      "adres": "Atatürk Mah. Sivas Şehitleri Cd. No: 8 31800  Samandağ Hatay",
-      "lat": 36.0845,
-      "lng": 35.97768
+      "adres": "Atatürk Mah. Sivas Şehitleri Cd. No: 2 31800  Samandağ Hatay",
+      "lat": 36.08469,
+      "lng": 35.97766
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Yayladağı/Hatay Şubesi",
-      "adres": "Çamaltı Mah. Atatürk 13 Cd. No: 63 31550 Yayladağı Hatay ",
-      "lat": 35.901167,
-      "lng": 36.064355
+      "adres": "Çamaltı Mah. Atatürk 13 Cd. No: 1 31550  Yayladağı Hatay ",
+      "lat": 35.90116,
+      "lng": 36.06435
     },
     {
       "bank_no": 3,
@@ -59935,7 +59943,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Gelendost/Isparta Şubesi",
-      "adres": "Aşağı Mah. Cami Cd. No: 1 / Z3 32900 Gelendost Isparta ",
+      "adres": "Haydarpaşa Mah. Fevzipaşa Cd. No: 22 32900 Gelendost Isparta",
       "lat": 38.12167,
       "lng": 31.01417
     },
@@ -60358,6 +60366,14 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Atrium/İstanbul Şubesi",
+      "adres": "Ataköy 7-8-9-10. Kısım Mah. Karanfil Sk. No: 2 / 49 34158  B",
+      "lat": 40.98871,
+      "lng": 28.84496
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Yeşilköy/İstanbul Şubesi",
       "adres": "Yeşilköy Mah. İstasyon Cd. No: 1 / 19 34149  Bakırköy İstanb",
       "lat": 40.96082,
@@ -60382,18 +60398,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Atrium/İstanbul Şubesi",
-      "adres": "Ataköy 7-8-9-10. Kısım Mah. Karanfil Sk. No: 2 / 49 34158  B",
-      "lat": 40.98871,
-      "lng": 28.84496
+      "adi": "Bakırköy/İstanbul Şubesi",
+      "adres": "Zeytinlik Mah. Fahri Korutürk Cd. No: 1 /1 34000  Bakırköy İ",
+      "lat": 40.97998,
+      "lng": 28.87403
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Ataköy/İstanbul Şubesi",
-      "adres": "Ataköy 2-5-6. Kisim Mah. Nergis Yolu Sk. No: 13 /2A 34158 Ba",
-      "lat": 40.97884,
-      "lng": 28.85483
+      "adi": "Cevizlibağ-Topkapı/İstanbul Şubesi",
+      "adres": "Galleria Avm Ataköy 1. Kısım Mah. Rauf Orbay Cd. No: 6 34158",
+      "lat": 41.01891,
+      "lng": 28.91052
     },
     {
       "bank_no": 3,
@@ -60414,10 +60430,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Bakırköy/İstanbul Şubesi",
-      "adres": "Zeytinlik Mah. Fahri Korutürk Cd. No: 1 /1 34000  Bakırköy İ",
-      "lat": 40.97998,
-      "lng": 28.87403
+      "adi": "Ataköy/İstanbul Şubesi",
+      "adres": "Ataköy 2-5-6. Kisim Mah. Nergis Yolu Sk. No: 13 /2A 34158 Ba",
+      "lat": 40.97884,
+      "lng": 28.85483
     },
     {
       "bank_no": 3,
@@ -60503,9 +60519,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Rami/İstanbul Şubesi",
-      "adres": "Muratpaşa Mah. Uluyol Cd. No: 17 -19L 34040 Bayrampaşa İstan",
-      "lat": 41.04916,
-      "lng": 28.92004
+      "adres": "Muratpaşa Mah. Uluyol Cd. No: 17 -19L 34040  Bayrampaşa İsta",
+      "lat": 41.04693,
+      "lng": 28.91116
     },
     {
       "bank_no": 3,
@@ -60526,38 +60542,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Nisbetiye/İstanbul Şubesi",
-      "adres": "Nisbetiye Mah. Aytar Cd. No: 22 A 34340 Beşiktaş İstanbul ",
-      "lat": 41.07472,
-      "lng": 29.01827
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Ihlamurdere-Beşiktaş/İstanbul Şubesi",
-      "adres": "Türkali Mah. Yeniyol Sk. No: 6 A 34357  Beşiktaş İstanbul ",
-      "lat": 41.04593,
-      "lng": 29.00262
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Levent/İstanbul Şubesi",
-      "adres": "Levent Mah. Çarşı Cd. No: 30 34335 Beşiktaş İstanbul ",
-      "lat": 41.07609,
-      "lng": 29.01662
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Fulya/İstanbul Şubesi",
-      "adres": "Dikilitaş Mah. Yeşilçimen Sk. No: 15 34349 Beşiktaş İstanbul",
-      "lat": 41.0576,
-      "lng": 29.00093
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Ortaköy/İstanbul Şubesi",
       "adres": "Ortaköy Mah. Dereboyu Cd. No: 22 A 34347  Beşiktaş İstanbul ",
       "lat": 41.04988,
@@ -60574,42 +60558,34 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Dikilitaş/İstanbul Şubesi",
-      "adres": "Dikilitaş Mah. Emirhan Cd. No: 85 A 34349 Beşiktaş İstanbul ",
-      "lat": 41.056298,
-      "lng": 29.004947
+      "adi": "Fulya/İstanbul Şubesi",
+      "adres": "Dikilitaş Mah. Yeşilçimen Sk. No: 15 34349 Beşiktaş İstanbul",
+      "lat": 41.0576,
+      "lng": 29.00093
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "4.Levent/İstanbul Şubesi",
-      "adres": "Konaklar Mah. Akçam Cd. No: 1 34330  Beşiktaş İstanbul ",
-      "lat": 41.08667,
-      "lng": 29.00744
+      "adi": "Levent/İstanbul Şubesi",
+      "adres": "Levent Mah. Çarşı Cd. No: 30 34335 Beşiktaş İstanbul ",
+      "lat": 41.07609,
+      "lng": 29.01662
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Beşiktaş/İstanbul Şubesi",
-      "adres": "Sinanpaşa Mah. Köyiçi Cd. No: 8 / 34022 Beşiktaş İstanbul ",
-      "lat": 41.04353,
-      "lng": 29.0058
+      "adi": "Ihlamurdere-Beşiktaş/İstanbul Şubesi",
+      "adres": "Türkali Mah. Yeniyol Sk. No: 6 A 34357  Beşiktaş İstanbul ",
+      "lat": 41.04593,
+      "lng": 29.00262
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Levent/İstanbul Ticari Şube",
-      "adres": "Konaklar Mah. Selvili Sk. No: 1 /2 / 34330 Beşiktaş İstanbul",
-      "lat": 41.085318,
-      "lng": 29.007998
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Arnavutköy Boğaziçi/İstanbul Şubesi",
-      "adres": "Arnavutköy Mah. Francalacı Cd. No: 26 /1 34345 Beşiktaş İsta",
-      "lat": 41.06746,
-      "lng": 29.04246
+      "adi": "Nisbetiye/İstanbul Şubesi",
+      "adres": "Nisbetiye Mah. Aytar Cd. No: 22 A 34340 Beşiktaş İstanbul ",
+      "lat": 41.07472,
+      "lng": 29.01827
     },
     {
       "bank_no": 3,
@@ -60622,10 +60598,42 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Beykoz/İstanbul Şubesi",
-      "adres": "Fevzi Paşa Cd. No: 38 34820 Beykoz İstanbul ",
-      "lat": 41.13483,
-      "lng": 29.09105
+      "adi": "Arnavutköy Boğaziçi/İstanbul Şubesi",
+      "adres": "Arnavutköy Mah. Francalacı Cd. No: 26 /1 34345 Beşiktaş İsta",
+      "lat": 41.06746,
+      "lng": 29.04246
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Levent/İstanbul Ticari Şube",
+      "adres": "Konaklar Mah. Selvili Sk. No: 1 /2 / 34330 Beşiktaş İstanbul",
+      "lat": 41.085318,
+      "lng": 29.007998
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Beşiktaş/İstanbul Şubesi",
+      "adres": "Sinanpaşa Mah. Köyiçi Cd. No: 8 / 34022 Beşiktaş İstanbul ",
+      "lat": 41.04353,
+      "lng": 29.0058
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "4.Levent/İstanbul Şubesi",
+      "adres": "Konaklar Mah. Akçam Cd. No: 1 34330  Beşiktaş İstanbul ",
+      "lat": 41.08667,
+      "lng": 29.00744
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Dikilitaş/İstanbul Şubesi",
+      "adres": "Dikilitaş Mah. Emirhan Cd. No: 85 A 34349 Beşiktaş İstanbul ",
+      "lat": 41.056298,
+      "lng": 29.004947
     },
     {
       "bank_no": 3,
@@ -60646,8 +60654,32 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
+      "adi": "Beykoz/İstanbul Şubesi",
+      "adres": "Fevzi Paşa Cd. No: 38 34820 Beykoz İstanbul ",
+      "lat": 41.13483,
+      "lng": 29.09105
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Beylikdüzü/İstanbul Şubesi",
+      "adres": "Beylikdüzüosb Hürriyet Blv. No: 2 / 1 34524  Beylikdüzü İsta",
+      "lat": 41.00693,
+      "lng": 28.66239
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Beykent/İstanbul Şubesi",
+      "adres": "Adnan Kahveci Mah. Alemdağ Cd. No: 2 /1 / 75 34528 Beylikdüz",
+      "lat": 41.0151,
+      "lng": 28.62645
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
       "adi": "Yakuplu-Beylikdüzü/İstanbul Şubesi",
-      "adres": "Yakuplu Mah. Osman Gazi Cd. No: 1 A / 1 34524  Beylikdüzü İs",
+      "adres": "Yakuplu Mah. Osman Gazi Cd. No: 1 A / 6 34524 Beylikdüzü İst",
       "lat": 40.98958,
       "lng": 28.6663
     },
@@ -60662,26 +60694,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Beykent/İstanbul Şubesi",
-      "adres": "Adnan Kahveci Mah. Alemdağ Cd. No: 2 /1 / 75 34528 Beylikdüz",
-      "lat": 41.0151,
-      "lng": 28.62645
+      "adi": "Cihangir/İstanbul Şubesi",
+      "adres": "Gümüşsuyu Mah. Mete Cd. No: 22 A 34433  Beyoğlu İstanbul ",
+      "lat": 41.03717,
+      "lng": 28.98652
     },
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Beylikdüzü/İstanbul Şubesi",
-      "adres": "Beylikdüzüosb Hürriyet Blv. No: 2 / 1 34524  Beylikdüzü İsta",
-      "lat": 41.00693,
-      "lng": 28.66239
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Beyoğlu/İstanbul Şubesi",
-      "adres": "Şehit Muhtar Mah. İstiklal Cd. No: 26 34430 Beyoğlu İstanbul",
-      "lat": 41.03563,
-      "lng": 28.98232
+      "adi": "Okmeydanı/İstanbul Şubesi",
+      "adres": "Fetihtepe Mah. Fatih Sultan Cd. No: 77 A 34445 Beyoğlu İstan",
+      "lat": 41.04797,
+      "lng": 28.95845
     },
     {
       "bank_no": 3,
@@ -60694,10 +60718,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Cihangir/İstanbul Şubesi",
-      "adres": "Gümüşsuyu Mah. Mete Cd. No: 22 A 34433  Beyoğlu İstanbul ",
-      "lat": 41.03717,
-      "lng": 28.98652
+      "adi": "Beyoğlu/İstanbul Şubesi",
+      "adres": "Şehit Muhtar Mah. İstiklal Cd. No: 26 34430 Beyoğlu İstanbul",
+      "lat": 41.03563,
+      "lng": 28.98232
     },
     {
       "bank_no": 3,
@@ -60718,10 +60742,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Okmeydanı/İstanbul Şubesi",
-      "adres": "Fetihtepe Mah. Fatih Sultan Cd. No: 77 A 34445 Beyoğlu İstan",
-      "lat": 41.04797,
-      "lng": 28.95845
+      "adi": "Kasımpaşa/İstanbul Şubesi",
+      "adres": "Yahya Kahya Mah. Bahriye Cd. No: 52 34440 Beyoğlu İstanbul ",
+      "lat": 41.03514,
+      "lng": 28.97006
     },
     {
       "bank_no": 3,
@@ -60734,10 +60758,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Kasımpaşa/İstanbul Şubesi",
-      "adres": "Yahya Kahya Mah. Bahriye Cd. No: 52 34440 Beyoğlu İstanbul ",
-      "lat": 41.03514,
-      "lng": 28.97006
+      "adi": "Mimaroba/İstanbul Şubesi",
+      "adres": "Ekinoba Mah. Mustafa Kemal Blv. No: 7 /3A 34535 Büyükçekmece",
+      "lat": 41.00843,
+      "lng": 28.53673
     },
     {
       "bank_no": 3,
@@ -60762,14 +60786,6 @@
       "adres": "Fatih Mah. Adnan Kahveci Cd. No: 14 B 34500  Büyükçekmece İs",
       "lat": 41.0207,
       "lng": 28.58632
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Mimaroba/İstanbul Şubesi",
-      "adres": "Ekinoba Mah. Mustafa Kemal Blv. No: 7 /3A 34535 Büyükçekmece",
-      "lat": 41.00843,
-      "lng": 28.53673
     },
     {
       "bank_no": 3,
@@ -61391,9 +61407,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Yakacık-Kartal/İstanbul Şubesi",
-      "adres": "Yakacık Çarşı Mah. Samandıra No: 5 A 34876 Kartal İstanbul ",
-      "lat": 40.92055,
-      "lng": 29.22476
+      "adres": "Yakacık Çarşı Mah. Samandıra Cd. No: 5 A 34876  Kartal İstan",
+      "lat": 40.91881,
+      "lng": 29.22474
     },
     {
       "bank_no": 3,
@@ -61966,18 +61982,10 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "Ümraniye/İstanbul Şubesi",
-      "adres": "Atatürk Mah. Alemdağ Cd. No: 27 34670 Ümraniye İstanbul ",
-      "lat": 41.02491,
-      "lng": 29.08873
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Çarşı-Ümraniye/İstanbul Şubesi",
-      "adres": "İstiklal Mah. Sütçü İmam Cd. No: 151 34762 Ümraniye İstanbul",
-      "lat": 41.02404,
-      "lng": 29.09764
+      "adi": "İstanbul Anadolu Kurumsal Şube",
+      "adres": "Finanskent Mah. Finans Cd. No: 44 B / 2 34760 Ümraniye İstan",
+      "lat": 41.000674,
+      "lng": 29.107822
     },
     {
       "bank_no": 3,
@@ -61986,6 +61994,14 @@
       "adres": "Yukarı Dudullu Mah. Necip Fazıl Blv. No: 44 /19 34775 Ümrani",
       "lat": 41.00355,
       "lng": 29.15819
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "İstanbul Finans Merkezi Şubesi",
+      "adres": "Finanskent Mah. Finans Cd. No: 1 34764  Ümraniye İstanbul ",
+      "lat": 41.0008,
+      "lng": 29.10838
     },
     {
       "bank_no": 3,
@@ -62070,14 +62086,6 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "İstanbul Anadolu Kurumsal Şube",
-      "adres": "Finanskent Mah. Finans Cd. No: 44 B / 2 34760 Ümraniye İstan",
-      "lat": 41.000674,
-      "lng": 29.107822
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
       "adi": "Kozyatağı/İstanbul Ticari Şube",
       "adres": "Finanskent Mah. Finans Cd. No: 44 B / 1 34760 Ümraniye İstan",
       "lat": 41.0008,
@@ -62086,10 +62094,18 @@
     {
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
-      "adi": "İstanbul Finans Merkezi Şubesi",
-      "adres": "Finanskent Mah. Finans Cd. No: 1 34764  Ümraniye İstanbul ",
-      "lat": 41.0008,
-      "lng": 29.10838
+      "adi": "Çarşı-Ümraniye/İstanbul Şubesi",
+      "adres": "İstiklal Mah. Sütçü İmam Cd. No: 151 34762 Ümraniye İstanbul",
+      "lat": 41.02404,
+      "lng": 29.09764
+    },
+    {
+      "bank_no": 3,
+      "bank_name": "Ziraat Bankası",
+      "adi": "Ümraniye/İstanbul Şubesi",
+      "adres": "Atatürk Mah. Alemdağ Cd. No: 27 34670 Ümraniye İstanbul ",
+      "lat": 41.02491,
+      "lng": 29.08873
     },
     {
       "bank_no": 3,
@@ -62194,14 +62210,6 @@
       "adres": "Nuripaşa Mah. 14. Sk. No: 42 A 34025 Zeytinburnu İstanbul ",
       "lat": 40.98602,
       "lng": 28.90418
-    },
-    {
-      "bank_no": 3,
-      "bank_name": "Ziraat Bankası",
-      "adi": "Cevizlibağ-Topkapı/İstanbul Şubesi",
-      "adres": "Maltepe Mah. Yedikule Çırpıcı Yol Sk. No: 2 L 34010 Zeytinbu",
-      "lat": 41.01891,
-      "lng": 28.91052
     },
     {
       "bank_no": 3,
@@ -62784,8 +62792,8 @@
       "bank_name": "Ziraat Bankası",
       "adi": "Yeni Gıda Çarşısı/İzmir Şubesi",
       "adres": "Halkapınar Mah. Pakistan Blv. No: 19 /4A 35170 Konak İzmir ",
-      "lat": 38.42493,
-      "lng": 27.16969
+      "lat": 38.431591,
+      "lng": 27.167141
     },
     {
       "bank_no": 3,
@@ -63047,7 +63055,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Karabük Şubesi",
-      "adres": "Bayır Mah. Fevzi Fırat Cd. No: 82 A 78030 Karabük ",
+      "adres": "Yenişehir Mah. Ömer Lütfü Özaytaç Cd. No: 5 A 78200 Karabük ",
       "lat": 41.19634,
       "lng": 32.61455
     },
@@ -66039,9 +66047,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Uzunçarşı/Sakarya Şubesi",
-      "adres": "Cumhuriyet Mah. Dr.Kamil Sk. No: 13 A 54100 Adapazarı Sakary",
-      "lat": 40.77906,
-      "lng": 30.40098
+      "adres": "Cumhuriyet Mah. Dr.Kamil Sk. No: 13 A 54100  Adapazarı Sakar",
+      "lat": 40.7792,
+      "lng": 30.39755
     },
     {
       "bank_no": 3,
@@ -66327,8 +66335,8 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Salıpazarı/Samsun Şubesi",
-      "adres": "Bereket Mah. Çarşamba Cd. No: 22 55530 Salıpazarı Samsun ",
-      "lat": 41.08258,
+      "adres": "Bereket Mah. Çarşamba Cd. No: 1 A 55530  Salıpazarı Samsun ",
+      "lat": 41.08257,
       "lng": 36.82473
     },
     {
@@ -66495,9 +66503,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Türkeli/Sinop Şubesi",
-      "adres": "Güzelyurt Mah. Alparslan Türkeş Cd. No: 28 A 57900 Türkeli S",
-      "lat": 41.94756,
-      "lng": 34.33861
+      "adres": "Güzelyurt Mah. 15 Temmuz Şehitler Meydanı No: 9 A 57900  Tür",
+      "lat": 41.94638,
+      "lng": 34.33703
     },
     {
       "bank_no": 3,
@@ -146335,7 +146343,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "İstanbul Teknik Üniversitesi Bağlı Şubesi",
-      "adres": "Reşitpaşa Mahallesi Katar Caddesi No: 2/23 C",
+      "adres": "Reşitpaşa Mahallesi Katar Caddesi No: 2/23A",
       "lat": 41.104642,
       "lng": 29.020619
     },
@@ -438910,14 +438918,6 @@
     {
       "bank_no": 37,
       "bank_name": "Yapı Kredi",
-      "adi": "Ortaköy Şubesi",
-      "adres": "Mecidiye Mahallesi Muallim Naci Caddesi No:3-5/2",
-      "lat": 41.0484,
-      "lng": 29.0249
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
       "adi": "Karabük Şubesi",
       "adres": "Geçici Adres: Bayır Mah. Menderes Cad. Cebioğlu Twin Towers ",
       "lat": 41.1954,
@@ -439042,14 +439042,6 @@
       "adres": "Büyükdere Caddesi No:111 Gayrettepe",
       "lat": 41.0673,
       "lng": 29.0038
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Sultanhamam Ticari Şubesi",
-      "adres": "Hobyar Mahallesi Aşirefendi Caddesi No:31 Kat:1",
-      "lat": 41.0148,
-      "lng": 28.9713
     },
     {
       "bank_no": 37,
@@ -439878,14 +439870,6 @@
     {
       "bank_no": 37,
       "bank_name": "Yapı Kredi",
-      "adi": "Şehremini Şubesi",
-      "adres": "Şehremini Mah. Büyük Saray Meydanı Cad. No:12 A",
-      "lat": 41.016,
-      "lng": 28.9299
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
       "adi": "Moda Şubesi",
       "adres": "Caferağa Mahallesi Moda Caddesi Yapı Kredi Blok No:129",
       "lat": 40.9831,
@@ -440494,14 +440478,6 @@
     {
       "bank_no": 37,
       "bank_name": "Yapı Kredi",
-      "adi": "Ezine Şubesi",
-      "adres": "Camikebir Mahallesi Seferşah Caddesi No:49/A",
-      "lat": 39.7862,
-      "lng": 26.337
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
       "adi": "Samandağ Şubesi",
       "adres": "Cumhuriyet Mahallesi Ahmet Yesevi Cad. No:2E Samandağ/Hatay",
       "lat": 36.086156,
@@ -440522,14 +440498,6 @@
       "adres": "Hasan Çelebi Mahallesi Cumhuriyet Caddesi No:64/A",
       "lat": 37.7557,
       "lng": 39.3189
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Yenisanayi Şubesi",
-      "adres": "Kazım Karabekir Cad.No:74/3-4",
-      "lat": 39.9469,
-      "lng": 32.85
     },
     {
       "bank_no": 37,
@@ -440806,14 +440774,6 @@
     {
       "bank_no": 37,
       "bank_name": "Yapı Kredi",
-      "adi": "Reyhanlı Şubesi",
-      "adres": "Cumhuriyet Mahallesi Atatürk Caddesi Demiriler Apt. No:61/2",
-      "lat": 36.2657,
-      "lng": 36.5676
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
       "adi": "Darıca Şubesi",
       "adres": "Fevzi Çakmak Mahallesi İstasyon Caddesi No:444",
       "lat": 40.7766,
@@ -440922,14 +440882,6 @@
       "adres": "Merkez Mah.Çiğdem Cad.No:30",
       "lat": 40.9821,
       "lng": 28.7214
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Bulancak Şubesi",
-      "adres": "İhsaniye Mah.15 Temmuz Cad.No:127",
-      "lat": 40.937,
-      "lng": 38.2277
     },
     {
       "bank_no": 37,
@@ -441462,14 +441414,6 @@
     {
       "bank_no": 37,
       "bank_name": "Yapı Kredi",
-      "adi": "Yüzyıl Mahallesi Şubesi",
-      "adres": "Oruç Reis Mahallesi Barbaros Caddesi No:48",
-      "lat": 41.0584,
-      "lng": 28.8551
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
       "adi": "Muratlı Şubesi",
       "adres": "Muradiye Mahallesi 100. Yıl Caddesi No:45",
       "lat": 41.1704,
@@ -441914,14 +441858,6 @@
       "adres": "Barbaros Mah. Mor Sümbül Sok. Nidakule No:7/3A",
       "lat": 40.997933,
       "lng": 29.097977
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Küçükçekmece  Şubesi",
-      "adres": "Cumhuriyet Mahallesi Aşık Veysel Caddesi No:11/A",
-      "lat": 40.9933,
-      "lng": 28.7709
     },
     {
       "bank_no": 37,
@@ -442538,14 +442474,6 @@
       "adres": "Vani Mehmet Mah. Pazaryeri Sk. No:11A İç Kapı No: 1",
       "lat": 40.1997,
       "lng": 29.2132
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Beyşehir Şubesi",
-      "adres": "Dalyan Mahallesi 40453.Sok. No:1A",
-      "lat": 37.68,
-      "lng": 31.7243
     },
     {
       "bank_no": 37,
@@ -443486,14 +443414,6 @@
     {
       "bank_no": 37,
       "bank_name": "Yapı Kredi",
-      "adi": "Ereğli Bulvar Şubesi",
-      "adres": "Müftü Mahallesi Amiral  Çetinkaya Apatay Bulvarı No:39",
-      "lat": 41.2733,
-      "lng": 31.4327
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
       "adi": "Diclekent Şubesi",
       "adres": "Diclekent Mahallesi Diclekent Bulvar Hevidar 1 Sitesi No:117",
       "lat": 37.9505,
@@ -443618,14 +443538,6 @@
       "adres": "Mimar Sinan Mahallesi Çorum Sanayi Sitesi 10.Cadde No:15",
       "lat": 40.521,
       "lng": 34.9385
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Kuzey Adana Şubesi",
-      "adres": "Mağfesığmaz Mahallesi Turgut Özal Bulvarı No:65/A",
-      "lat": 37.042,
-      "lng": 35.3126
     },
     {
       "bank_no": 37,
@@ -444210,14 +444122,6 @@
       "adres": "Yalı Mah.Caher Dudayev Bulvarı No:59/C",
       "lat": 38.4739,
       "lng": 27.0833
-    },
-    {
-      "bank_no": 37,
-      "bank_name": "Yapı Kredi",
-      "adi": "Uşak Osb Şubesi",
-      "adres": "Organize Sanayi Bölgesi 102.Cadde No: 103/B",
-      "lat": 38.676,
-      "lng": 29.2193
     },
     {
       "bank_no": 37,
