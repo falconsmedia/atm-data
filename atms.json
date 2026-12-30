@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:38:51.356049Z",
+  "updated_at": "2026-12-30T10:27:52.729431Z",
   "total": 59637,
   "banks": {
     "Ziraat Bankası": 8475,
@@ -54023,7 +54023,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Toros/Adana Şubesi",
-      "adres": "Güzelyalı Mah. Turgut Özal Blv. No: 4 01170  Çukurova Adana ",
+      "adres": "Güzelyalı Mah. Turgut Özal Blv. No: 44 B 01170 Çukurova Adan",
       "lat": 37.04126,
       "lng": 35.31438
     },
@@ -54847,7 +54847,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Merkez/Ankara Şubesi",
-      "adres": "Hacı Bayram Mah. Şehit Teğmen Kalmaz Posta No: 16 B 06050 Al",
+      "adres": "Hacı Bayram Mah. Şehit Teğmen Kalmaz Posta Cd. No: 16 B 0605",
       "lat": 39.93989,
       "lng": 32.85637
     },
@@ -59775,7 +59775,7 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Defne/Hatay Şubesi",
-      "adres": "Sümerler Mah. Harbiye Blv. No: 123 31160  Defne Hatay ",
+      "adres": "Sümerler Mah. Harbiye Blv. No: 24 31160  Defne Hatay ",
       "lat": 36.18613,
       "lng": 36.15244
     },
@@ -59855,9 +59855,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Reyhanlı/Hatay Şubesi",
-      "adres": "Yeni Mah. Atatürk Cd. No: 36 31500 Reyhanlı Hatay ",
-      "lat": 36.265536,
-      "lng": 36.567423
+      "adres": "Yeni Mah. Şehit Cüneyt Güder Cd. No: 13 / 1 31500  Reyhanlı ",
+      "lat": 36.26553,
+      "lng": 36.56742
     },
     {
       "bank_no": 3,
@@ -63671,9 +63671,9 @@
       "bank_no": 3,
       "bank_name": "Ziraat Bankası",
       "adi": "Kale/Kırıkkale Şubesi",
-      "adres": "Güzeltepe Mah. Hürriyet Cd. No: 105 A 71200 Kırıkkale ",
-      "lat": 39.85025,
-      "lng": 33.50146
+      "adres": "Kaletepe Mah. Alparslan Türkeş Blv. No: 185 /1 71400 Kırıkka",
+      "lat": 39.84937,
+      "lng": 33.50683
     },
     {
       "bank_no": 3,
