@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T10:27:52.729431Z",
-  "total": 59637,
+  "updated_at": "2026-12-31T10:26:13.126278Z",
+  "total": 59636,
   "banks": {
     "Ziraat Bankası": 8475,
     "Halkbank": 5136,
@@ -9,7 +9,7 @@
     "Alternatifbank": 46,
     "Burgan Bank": 49,
     "Birleşik Fon Bankası": 1,
-    "QNB": 4181,
+    "QNB": 4180,
     "Şekerbank": 495,
     "Turkland Bank": 11,
     "ICBC Turkey": 35,
@@ -236406,10 +236406,10 @@
     {
       "bank_no": 15,
       "bank_name": "QNB",
-      "adi": "Avcılar Kampüs",
-      "adres": "Cerrahpaşa Mah. Koca Mustafapaşa Cad. No:52/2 ",
-      "lat": 41.005678,
-      "lng": 28.937902
+      "adi": "Başakşehir International ",
+      "adres": "Kayaşehir Mah. Kayaşehir Bulv. Avrupa Konutları 1.Etap Sites",
+      "lat": 41.124443,
+      "lng": 28.769347
     },
     {
       "bank_no": 15,
@@ -237696,8 +237696,8 @@
       "bank_name": "QNB",
       "adi": "Kahramanmaraş Onikişubat ",
       "adres": "Mimar Sinan Mah. Alparslan Türkeş Bul. No:62E ",
-      "lat": 36.883361,
-      "lng": 37.5889
+      "lat": 37.588821,
+      "lng": 36.883244
     },
     {
       "bank_no": 15,
@@ -238186,14 +238186,6 @@
       "adres": "Aşağı Nohutlu Mah.Sakarya Cad. No:8/A ",
       "lat": 39.823237,
       "lng": 34.808774
-    },
-    {
-      "bank_no": 15,
-      "bank_name": "QNB",
-      "adi": "Yüreğir",
-      "adres": "Seyhan Mah. İlbey Güneş Cad. Kardeşler Apartmanı No:4 İç Kap",
-      "lat": 36.986373,
-      "lng": 35.336878
     },
     {
       "bank_no": 15,
