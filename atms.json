@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T10:26:13.126278Z",
-  "total": 59636,
+  "updated_at": "2027-01-01T10:50:56.376074Z",
+  "total": 59631,
   "banks": {
     "Ziraat Bankası": 8475,
     "Halkbank": 5136,
@@ -42,7 +42,7 @@
     "Nurol Yatırım Bankası": 1,
     "BankPozitif": 1,
     "Aktif Yatırım Bankası": 16,
-    "Odeabank": 74,
+    "Odeabank": 69,
     "MUFG Bank": 1,
     "Intesa Sanpaolo": 1,
     "Rabobank": 1,
@@ -141895,7 +141895,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Atikop/Adana Şubesi",
-      "adres": "Yeşiloba Mahallesi Turan Cemal Beriker Bulvarı Adana İş Merk",
+      "adres": "Yeşiloba Mahallesi Turhan Cemal Beriker Bulvarı Adana İş Mer",
       "lat": 36.996442,
       "lng": 35.253785
     },
@@ -142319,7 +142319,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Ankara Kamu Kurumsal Şubesi",
-      "adres": "Çukurambar Mahallesi 1424 Caddesi No:6/2",
+      "adres": "Çukurambar Mahallesi 1424 Caddesi No:6/2 İç Kapı No:4",
       "lat": 39.9057,
       "lng": 32.8033
     },
@@ -142895,7 +142895,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Ege Mahallesi Ankara Şubesi",
-      "adres": "Ege Mahallesi Nato Yolu Caddesi No:242/A-B",
+      "adres": "Ege Mahallesi Nato Yolu Caddesi No:162/F",
       "lat": 39.898224,
       "lng": 32.920256
     },
@@ -142903,7 +142903,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Hüseyingazi Ankara Şubesi",
-      "adres": "Ekin Mahallesi Bostancık Cad. No:306/A-B-C",
+      "adres": "Ekin Mahallesi Bostancık Caddesi No:136/A",
       "lat": 39.963746,
       "lng": 32.94341
     },
@@ -143151,7 +143151,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Mahmutlar Alanya Antalya Şubesi",
-      "adres": "Mahmutlar Mahallesi Barbaros Caddesi",
+      "adres": "Mahmutlar Mahallesi Barbaros Caddesi No:83A",
       "lat": 36.48901,
       "lng": 32.09594
     },
@@ -143407,7 +143407,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Kızılırmak Caddesi Muratpaşa Antalya Şubesi",
-      "adres": "Kızılırmak Caddesi Yenigün Mahallesi No:36/A",
+      "adres": "Yenigün Mahallesi Kızılırmak Caddesi No:36/A",
       "lat": 36.90298,
       "lng": 36.90298
     },
@@ -143639,7 +143639,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Gönen Şubesi",
-      "adres": "Akçaali Mah.Atatürk Cad. No:17",
+      "adres": "Altay Mahallesi Hüseyin Tümer Caddesi No:51/A ",
       "lat": 40.106411,
       "lng": 27.650661
     },
@@ -143679,7 +143679,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Altıeylül Balıkesir Şubesi",
-      "adres": "Yıldız Mahalllesi 14104 Sokak No:1",
+      "adres": "Yıldız Mahallesi 14104 Sokak No:1",
       "lat": 38.37234,
       "lng": 27.18088
     },
@@ -143839,7 +143839,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "İznik Bursa Şubesi",
-      "adres": "Yeni Mahllesi Kılıçaslan_1 Caddesi No:140A",
+      "adres": "Yeni Mahallesi Kılıçaslan_1 Caddesi No:140A",
       "lat": 40.4278,
       "lng": 29.7261
     },
@@ -143951,8 +143951,8 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Nilüfer Şubesi",
-      "adres": "İhsaniye Mah. İzmir Yolu Atalay 9 Sitesi  A Blok No:23",
-      "lat": 40.211753,
+      "adres": "İhsaniye Mahallesi İzmir Yolu Caddesi No:124",
+      "lat": 40.21171,
       "lng": 28.98087
     },
     {
@@ -144231,7 +144231,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Honaz Denizli Şubesi",
-      "adres": "Yeni Mahalle Çarşı Meydanı No:30/C",
+      "adres": "Yeni Mahalle Çarşı/1 Sokak No:6",
       "lat": 37.752176,
       "lng": 29.270421
     },
@@ -144286,7 +144286,7 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Denizli Adliyesi İcra Daireleri Bağlı Şubesi",
+      "adi": "Denizli Adliyesi Şubesi",
       "adres": "Adalet Mahallesi Fatih Sultan Mehmet Caddesi No:4 Zemin Kat",
       "lat": 37.77747,
       "lng": 29.03355
@@ -144439,7 +144439,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Selimiye-Edirne Şubesi",
-      "adres": "1.Murat Mah. Talatpaşa Cad. No:82",
+      "adres": "1.Murat Mahallesi Atatürk Bulvarı No:232/1 Merkez/Edirne",
       "lat": 41.666027,
       "lng": 26.574399
     },
@@ -144607,7 +144607,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Bağlar Eskişehir Şubesi",
-      "adres": "Eskibağlar Mah. Üniversite Cad. No:22/B-C-D",
+      "adres": "Eskibağlar Mahallesi Prof.Dr. Yılmaz Büyükerşen Bulvarı No:2",
       "lat": 39.782346,
       "lng": 30.512602
     },
@@ -145086,7 +145086,7 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Bakırköy Adliyesi Yenibosna İstanbul Bağlı Şubesi",
+      "adi": "Bakırköy Adliyesi Bağlı Şubesi",
       "adres": "Fevzi Çakmak Mahallesi Ahmet Taner Kışlalı Caddesi No:6 Bakı",
       "lat": 40.9950979,
       "lng": 28.8336745
@@ -146031,9 +146031,9 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Çeliktepe İstanbul Şubesi",
-      "adres": "Çeliktepe Mah.İsmet İnönü Cad.No:52A",
-      "lat": 41.082968,
-      "lng": 29.001365
+      "adres": "Çeliktepe Mahallesi İsmet İnönü Caddesi No:26A",
+      "lat": 41.08331,
+      "lng": 29.00307
     },
     {
       "bank_no": 6,
@@ -146118,7 +146118,7 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Kartal E5 Şubesi İstanbul",
+      "adi": "Kartal E5 İstanbul Şubesi",
       "adres": "Soğanlık Yeni Mahallesi Soğanlık D-100 Kuzey Yanyol Caddesi ",
       "lat": 40.9181,
       "lng": 29.17522
@@ -146190,7 +146190,7 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Küçükçekmece Adliyesi İstanbul Bağlı Şubesi",
+      "adi": "Küçükçekmece Adliyesi Şubesi",
       "adres": "Kartaltepe Mahallesi 1.Malazgirt Caddesi No:2-4 İç Kapı No:1",
       "lat": 41.00049,
       "lng": 28.810293
@@ -146239,7 +146239,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Maltepe/İstanbul Şubesi",
-      "adres": "Bağlarbaşı Mahallesi Bağdat Cad. No 364/B",
+      "adres": "Feyzullah Mahallesi Bağdat Cad. No 336-338A",
       "lat": 40.926555,
       "lng": 29.129844
     },
@@ -146247,7 +146247,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Dolayoba İstanbul Şubesi",
-      "adres": "Velibaba Mahallesi Ankara Caddesi No:170",
+      "adres": "Velibaba Mahallesi Ankara Caddesi No:170F",
       "lat": 40.8990386220599,
       "lng": 29.2590749842825
     },
@@ -146391,7 +146391,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Vadistanbul Özel Bankacılık Şubesi",
-      "adres": "Ayazağa Mahallesi Kemerburbaz Caddesi Vadi İstanbul Park Sit",
+      "adres": "Ayazağa Mahallesi Kemerburgaz Caddesi Vadi İstanbul Park Sit",
       "lat": 41.1125578,
       "lng": 28.9843121
     },
@@ -146399,7 +146399,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Vadistanbul Şubesi",
-      "adres": "Ayazağa Mahallesi Kemerburbaz Caddesi Vadi İstanbul Park Sit",
+      "adres": "Ayazağa Mahallesi Kemerburgaz Caddesi Vadi İstanbul Park Sit",
       "lat": 41.1125578,
       "lng": 28.9843121
     },
@@ -146631,7 +146631,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Tuzla Şubesi",
-      "adres": "Postahane Mahallesi Mühendis Sokak No:23/A",
+      "adres": "Postane Mahallesi Mühendis Sokak No:23/A",
       "lat": 40.817414,
       "lng": 29.303758
     },
@@ -146639,7 +146639,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Tuzla Ticari Şubesi",
-      "adres": "İçmeler Mahallesi Çağdaş Sokak Vema Rezidans Sitesi No: 2C/3",
+      "adres": "İçmeler Mahallesi Çağdaş Sokak Vema Rezidans Sitesi C Blok N",
       "lat": 40.846079,
       "lng": 29.300825
     },
@@ -146655,7 +146655,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Ataşehir Kurumsal Şubesi",
-      "adres": "Saray Mahallesi Dr. Adnan Büyükdeniz Caddesi No:7A/34",
+      "adres": "İnkılap Mahallesi Dr. Adnan Büyükdeniz Caddesi No:7A/34",
       "lat": 41.0326174,
       "lng": 29.1135949
     },
@@ -146703,7 +146703,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Merkez İstanbul Şubesi",
-      "adres": "Finanskent Mahallesi Finanscaddesi No:40/G",
+      "adres": "Finanskent Mahallesi Finans Caddesi No:40/G",
       "lat": 40.9992,
       "lng": 29.1098
     },
@@ -147031,7 +147031,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Menderes Caddesi-Buca/İzmir Şubesi",
-      "adres": "Menderes Mahallesi Menderes Caddesi No: 92-92/A",
+      "adres": "Menderes Mahallesi Menderes Caddesi No: 28A",
       "lat": 38.38914,
       "lng": 27.107011
     },
@@ -147287,7 +147287,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Eşrefpaşa İzmir Şubesi",
-      "adres": "Zafetepe Mahallesi Eşrefpaşa Caddesi No:427-435A",
+      "adres": "Zafertepe Mahallesi Eşrefpaşa Caddesi No:427-435A",
       "lat": 38.40355,
       "lng": 27.1297
     },
@@ -147311,7 +147311,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Güzelyalı Şubesi",
-      "adres": "Güzelyalı Mha. Mithatpaşa Cad. Vakıf1 Apt. 1044A ",
+      "adres": "Güzelyalı Mahallesi Mithatpaşa Caddesi Vakıf1 Apt. 1044A ",
       "lat": 38.397586,
       "lng": 27.086148
     },
@@ -147327,7 +147327,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "İzmir Kemeraltı Şubesi",
-      "adres": "Konak Mahallesi Adnan 865 Sokak No:4-12",
+      "adres": "Konak Mahallesi 865 Sokak No:4-12",
       "lat": 38.4186,
       "lng": 27.1327
     },
@@ -147959,7 +147959,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Beyşehir Şubesi",
-      "adres": "Hacıarmağan Mahallesi 40753. No:12B",
+      "adres": "Hacıarmağan Mahallesi 40753. Sokak No:12B",
       "lat": 37.678373,
       "lng": 31.724508
     },
@@ -148182,8 +148182,8 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Darende/Malatya Şubesi",
-      "adres": "İbrahimpaşa Mallesi Köşker Hafız/1 Sokak No:6B",
+      "adi": "Darende Malatya Şubesi",
+      "adres": "İbrahimpaşa Mahallesi Köşker Hafız/1 Sokak No:6B",
       "lat": 38.5599167,
       "lng": 37.5274355
     },
@@ -148199,7 +148199,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Özsan Sanayi Malatya Şubesi",
-      "adres": "Yakınca Mahallesi Turfgut Özal Bıulvarı:No:209 ",
+      "adres": "Yakınca Mahallesi Turgut Özal Bulvarı:No:209 ",
       "lat": 38.3383733,
       "lng": 38.2465709
     },
@@ -148294,14 +148294,6 @@
     {
       "bank_no": 6,
       "bank_name": "Vakıfbank",
-      "adi": "Manisa Şubesi",
-      "adres": "Hafsa Sultan Mahallesi Mimar Sinan Bulvarı No:140/4",
-      "lat": 38.61726,
-      "lng": 27.41105
-    },
-    {
-      "bank_no": 6,
-      "bank_name": "Vakıfbank",
       "adi": "Şehzadeler Manisa Şubesi",
       "adres": "1. Anafartalar Mahallesi Gaziosmanpaşa Caddesi No:40/A",
       "lat": 38.614451,
@@ -148314,6 +148306,14 @@
       "adres": "Turan Mahallesi Atatürk Bulvarı No:182",
       "lat": 38.498008,
       "lng": 27.706916
+    },
+    {
+      "bank_no": 6,
+      "bank_name": "Vakıfbank",
+      "adi": "Manisa Şubesi",
+      "adres": "Hafsa Sultan Mahallesi Mimar Sinan Bulvarı No:140/4",
+      "lat": 38.61726,
+      "lng": 27.41105
     },
     {
       "bank_no": 6,
@@ -148367,8 +148367,8 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Midyat/Mardin Şubesi",
-      "adres": "Bağlar Mah. Cumhuriyet Blv. No: 111/Ğ-H-I",
-      "lat": 37.422569,
+      "adres": "Bağlar Mahallesi Cumhuriyet Bulvarı No:59B",
+      "lat": 37.422557,
       "lng": 41.346851
     },
     {
@@ -148447,7 +148447,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Babil Kavşağı Mersin Şubesi",
-      "adres": "Yeni Mahallesi Gazi Mustafa Kemal Bulvarı No:668D",
+      "adres": "Yeni Mahallesi Gazi Mustafa Kemal Bulvarı No:688D",
       "lat": 36.74455,
       "lng": 34.52886
     },
@@ -148623,7 +148623,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Yalıkavak Bodrum Muğla Şubesi",
-      "adres": "Dirmil Mahallaesi İnönü Caddesi No:29-B/1",
+      "adres": "Dirmil Mahallesi İnönü Caddesi No:29-B/1",
       "lat": 37.1029723,
       "lng": 27.314034
     },
@@ -148663,7 +148663,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Ürgüp Şubesi",
-      "adres": "İmran Mah. Atatürk Bul. No:42",
+      "adres": "Cumhuriyet Mahallesi Atatürk Bulvarı No:42",
       "lat": 38.6317,
       "lng": 34.913436
     },
@@ -148815,7 +148815,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Hendek Şubesi",
-      "adres": "Kemaliye Mahallesi Prof. Dr. Ayhan Kızıl Caddesi No:20/B",
+      "adres": "Kemaliye Mahallesi Prof. Dr. Ayhan Kızıl Caddesi No:16A",
       "lat": 40.795446,
       "lng": 30.741195
     },
@@ -149055,7 +149055,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Birecik Şanlıurfa Şubesi",
-      "adres": "Merkez Mahallesiadnan Menderes Bulvarı No:6/A",
+      "adres": "Merkez Mahallesi Adnan Menderes Bulvarı No:6/A",
       "lat": 37.02499,
       "lng": 37.97748
     },
@@ -149135,9 +149135,9 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Çerkezköy Şubesi",
-      "adres": "Gaziosmanpaşa Mah. Atatürk Cad. No:45 /B",
-      "lat": 41.286712,
-      "lng": 27.99928
+      "adres": "Gazi Mustafa Kemalpaşa Mahallesi Atatürk Cad. No:42/B",
+      "lat": 41.28718,
+      "lng": 27.9996
     },
     {
       "bank_no": 6,
@@ -149199,7 +149199,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Malkara Şubesi",
-      "adres": "Hacıevhat Mahalallesi 14 Kasım Caddesi No:4/A",
+      "adres": "Hacıevhat Mahallesi 14 Kasım Caddesi No:4/A",
       "lat": 40.893027,
       "lng": 26.903026
     },
@@ -149239,7 +149239,7 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Tekirdağ Şubesi",
-      "adres": "Yavuz Mah. Hükümet Cad. No:101",
+      "adres": "Yavuz Mahallesi Hükümet Caddesi No:129",
       "lat": 40.977456,
       "lng": 27.509797
     },
@@ -149351,9 +149351,9 @@
       "bank_no": 6,
       "bank_name": "Vakıfbank",
       "adi": "Yomra Şubesi",
-      "adres": "Kaşüstü Mahallesi Devlet Karayolu Caddesi No:29/1",
-      "lat": 40.964195,
-      "lng": 39.839008
+      "adres": "Kaşüstü Mahallesi Devlet Karayolu Caddesi No:31/A",
+      "lat": 40.9637,
+      "lng": 39.8392
     },
     {
       "bank_no": 6,
@@ -476438,10 +476438,10 @@
     {
       "bank_no": 105,
       "bank_name": "Odeabank",
-      "adi": "Suadiye Anadolu Merkez Şubesi",
-      "adres": "Suadiye Mahallesi Bağdat Caddesi No: 406/1",
-      "lat": 46.960719,
-      "lng": 29.079132
+      "adi": "Suadiye Kurumsal Merkez Şubesi",
+      "adres": "Caddebostan Mahallesi Noter Sk.  No:26/1-26/1A Blok:B Kat:Ze",
+      "lat": 40.962936,
+      "lng": 29.073974
     },
     {
       "bank_no": 105,
@@ -476518,34 +476518,10 @@
     {
       "bank_no": 105,
       "bank_name": "Odeabank",
-      "adi": "Mersin Şubesi ",
-      "adres": "Kültür Mahallesi İsmet İnönü Bulvarı No:146/A (Adres Kodı: 1",
-      "lat": 36.790294,
-      "lng": 34.623428
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
-      "adi": "Bodrum Şubesi ",
-      "adres": "Hasan Reşat Öncü Cad.No:12",
-      "lat": 37.041179,
-      "lng": 27.43359
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
       "adi": "Konya Şubesi ",
       "adres": "Feritpaşa Mahallesi Kule Caddesi No:7/B",
       "lat": 37.888508,
       "lng": 32.492724
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
-      "adi": "Eskişehir Şubesi",
-      "adres": "Hoşnudiye Mah.İsmet İnönü-1 Cad. No:13/E",
-      "lat": 39.777244,
-      "lng": 30.551716
     },
     {
       "bank_no": 105,
@@ -476568,8 +476544,8 @@
       "bank_name": "Odeabank",
       "adi": "Bebek Şubesi",
       "adres": "Bebek Mahallesi Cevdetpaşa Caddesi No:36",
-      "lat": 41.077988,
-      "lng": 29.044327
+      "lat": 41.078026,
+      "lng": 29.044314
     },
     {
       "bank_no": 105,
@@ -476694,6 +476670,22 @@
     {
       "bank_no": 105,
       "bank_name": "Odeabank",
+      "adi": "Suadiye Özel Bankacılık Merkez Şubesi",
+      "adres": "Suadiye Mahallesi  Bağdat Cd.   No:415 Daire :5-6 Kadıköy/İs",
+      "lat": 40.960827,
+      "lng": 29.080353
+    },
+    {
+      "bank_no": 105,
+      "bank_name": "Odeabank",
+      "adi": "Odeabank A.Ş. Dijital Şubesi",
+      "adres": "Esentepe Mahallesi Büyükdere Caddesi Levent 199 No:199 / 122",
+      "lat": 41.080496,
+      "lng": 29.010373
+    },
+    {
+      "bank_no": 105,
+      "bank_name": "Odeabank",
       "adi": "Maslak Şube",
       "adres": "Maslak Mahallesi Büyükdere Caddesi No:255 (Nurol Plaza) İç K",
       "lat": 41.115274,
@@ -476706,14 +476698,6 @@
       "adres": "Bağlar Mahallesi, Mimar Sinan Caddesi, No.70/A 34212",
       "lat": 41.02437,
       "lng": 28.817861
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
-      "adi": "Suadiye Anadolu Merkez Şube",
-      "adres": "Bağdat Caddesi No:406 / Suadiye / İstanbul",
-      "lat": 40.976488,
-      "lng": 29.097808
     },
     {
       "bank_no": 105,
@@ -476790,34 +476774,10 @@
     {
       "bank_no": 105,
       "bank_name": "Odeabank",
-      "adi": "Mersin Şube",
-      "adres": "Kültür Mah. İsmet İnönü Bulvarı, No: 146/A, Mersin",
-      "lat": 36.79035,
-      "lng": 34.62341
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
-      "adi": "Bodrum Şube",
-      "adres": "Yokuşbaşı Mah. Hasan Reşat Öncü Cad. No:12",
-      "lat": 37.042571,
-      "lng": 27.438597
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
       "adi": "Konya Şube",
       "adres": "Feritpaşa Mah. Kule Cad. No: 7 B Selçuklu-Konya",
       "lat": 37.888547,
       "lng": 32.492729
-    },
-    {
-      "bank_no": 105,
-      "bank_name": "Odeabank",
-      "adi": "Eskişehir Şube",
-      "adres": "Hoşnudiye Mah. İsmet İnönü-1 Cad. No:13/E",
-      "lat": 39.777336,
-      "lng": 30.517352
     },
     {
       "bank_no": 105,
